@@ -95,14 +95,20 @@ $$
 - $s_{\text{dog}}$ — Unrounded stake on the underdog.
 - $s_{\text{fav}}$ — Unrounded stake on the favorite.
 
-### 6. Profit, and ROI
-
-Compute the total committed capital $I$, net profit per outcome $\pi_i$, minimum profit $G_{\min}$, and ROI:
+### 6. Profit and ROI
+Compute the total committed capital, net profit per outcome, minimum profit, and return on investment:
 
 $$
-I = \sum_{i} s_i', \qquad \pi_i = s_i' \cdot o_i - I
+I = \sum_{i} s_i, \qquad \pi_i = s_i \cdot o_i - I
 $$
 
 $$
 G_{\min} = \min_{i}(\pi_i), \qquad \text{ROI (\%)} = \frac{G_{\min}}{I} \times 100
 $$
+
+- $s_i$ — Stake placed on outcome $i$.
+- $I$ — Total committed capital across all outcomes (`invested`).
+- $o_i$ — Best available decimal odds for outcome $i$.
+- $\pi_i$ — Net profit (or loss, if negative) if outcome $i$ wins (`net`).
+- $G_{\min}$ — Worst-case (minimum) net profit across all outcomes (`min_profit`).
+- $\text{ROI (\%)}$ — Return on investment, expressing $G_{\min}$ as a percentage of $I$ (`roi_pct`).
