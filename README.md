@@ -34,8 +34,9 @@ To use this project (If you do not want to use a live api key and just want to t
    $env:PROP_LINE_API_KEY="YOUR_PROPLINE_API_KEY"
    ```
 2. Set `USE_LIVE_API = True` in `arbitrage-simulator-v2.py` and run it.
+   
 
-#EXPLANATION
+# EXPLANATION
 
 ## What is arbitrage?
 Arbitrage works in multiple ways across sportsbooks and stocks. Its a concept where a user tries to either buy an asset at a certain price and sell it at a higher price in a different market. This works in stocks, but for this project, we use sportsbooks. For sportsbooks, arbitrage is basically trying to get the implied probability of an event under 100 so that the event remains profitable no matter which team wins.
