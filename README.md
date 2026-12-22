@@ -5,11 +5,39 @@ Starting off with this, DO NOT gamble or sports bet under any circumstance. This
 
 This simulator uses the Propline API. This is primarily because propline is an api that provides the most free requests with just an email. Propline primarily only uses american sportsbooks.
 
+To use this project (If you do not want to use a live api key and just want to test out the math. Make sure the snapshots_example file is in the folder, or you'll get an error.)
+1. Clone the repo:
+   ```bash
+   git clone (https://github.com/Prince3360/sports-arbitrage-simulator)
+   cd sports-arbitrage-simulator
+   ```
+   
+2. Run the script:
+   ```bash
+   python arbitrage-simulator-v2.py
+   ```
+   It will load `propline_odds_snapshots.example.json` and print any opportunities that match your thresholds.
 
-# What is arbitrage?
+## Running with a Live PropLine API Key
+
+1. Copy `secrets.example.json` to `secrets.json` (which is gitignored) and add your key:
+   ```json
+   {
+     "prop_line_api_key": "YOUR_PROPLINE_API_KEY"
+   }
+   ```
+   Alternatively, set the `PROP_LINE_API_KEY` environment variable:
+   ```powershell
+   $env:PROP_LINE_API_KEY="YOUR_PROPLINE_API_KEY"
+   ```
+2. Set `USE_LIVE_API = True` in `arbitrage-simulator-v2.py` and run it.
+
+#EXPLANATION
+
+## What is arbitrage?
 Arbitrage works in multiple ways across sportsbooks and stocks. Its a concept where a user tries to either buy an asset at a certain price and sell it at a higher price in a different market. This works in stocks, but for this project, we use sportsbooks. For sportsbooks, arbitrage is basically trying to get the implied probability of an event under 100 so that the event remains profitable no matter which team wins.
 
-# Explanation of odds and house edge
+## Explanation of odds and house edge
 Sportsbooks use a concept called "vig", also known as the house edge. Typically what this means is that for an event, lets say Team A vs Team B, you have two odds
 2.0 and 2.0 (As 2.0 is 1/2.0 which is 0.5 aka 50%)
 This would imply that both teams have a 50% chance of winning. This would be a fair bet with no vig. However, sportsbooks add vig and so you end up getting probabilities like 
@@ -21,7 +49,6 @@ A lot of this code is just API calls to get the sportsbook odds across multiple 
 
 The API we use gives sportsbook odds in american odds, (+200 or -150). This is complicated to understand so we convert it to decimal odds like before, like 1.5 or 3.2, etc.
 
-# The math I use
 This simulator also provides a weight variable, which basically means that you can weight the stake towards the favorite to make maximum profit if the favorite wins and to break even if the underdog of the event wins. If the weight is at 0.5, it will calculate to make equal profit no matter who wins. You can tweak your budget, max implied probability you want (which means that if you put down 0.99, it will find events that have an implied percentage lesser than 99%). I set it at 1.00 or 0.99, so 100% or 99% implied probability.
 
 
