@@ -1,0 +1,7066 @@
+{
+  "checked_sports": {
+    "baseball_mlb": 1797948625.9538167,
+    "basketball_nba": 1797948629.2158766,
+    "football_nfl": 1797948632.205117,
+    "hockey_nhl": 1797948636.0141435,
+    "soccer_epl": 1797948639.7739367,
+    "soccer_la_liga": 1797948646.1867893,
+    "soccer_serie_a": 1797948650.4175782,
+    "soccer_bundesliga": 1797948654.0395577,
+    "soccer_ligue_1": 1797948657.038267,
+    "soccer_uefa_champions_league": 1797948660.748207,
+    "basketball_wnba": 1797948662.7445602,
+    "cricket": 1797948665.1105225,
+    "basketball_nba_summer_league": 1797948666.6836486,
+    "soccer_germany_bundesliga2": 1797948669.4920614,
+    "basketball_euroleague": 1797948672.280391,
+    "basketball_germany_bbl": 1797948674.210029
+  },
+  "events": [
+    {
+      "fixture_id": "1003948",
+      "sport": "NBA",
+      "match": "Washington Wizards vs Toronto Raptors (NBA)",
+      "start_time": "2026-12-23T00:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 1.9259
+        },
+        "ballybet": {
+          "Washington Wizards": 1.8929,
+          "Toronto Raptors": 1.9259
+        },
+        "bet105": {
+          "Washington Wizards": 1.9346,
+          "Toronto Raptors": 1.9709
+        },
+        "bet99": {
+          "WAS Wizards": 1.8696,
+          "TOR Raptors": 1.9524
+        },
+        "bet9ja": {
+          "Washington Wizards": 1.8403,
+          "Toronto Raptors": 4.9259
+        },
+        "betclic_pt": {
+          "Washington Wizards": 1.7812,
+          "Toronto Raptors": 1.8621
+        },
+        "betdex": {
+          "Washington Wizards": 1.9434,
+          "Toronto Raptors": 1.9709
+        },
+        "betfair_ex": {
+          "Washington Wizards": 1.9804,
+          "Toronto Raptors": 2.0
+        },
+        "betika": {
+          "Washington Wizards": 1.8772,
+          "Toronto Raptors": 1.9709
+        },
+        "betmgm": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9804
+        },
+        "betonlineag": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "betparx": {
+          "Washington Wizards": 1.8929,
+          "Toronto Raptors": 1.9259
+        },
+        "betpoint": {
+          "Washington Wizards": 1.8197,
+          "Toronto Raptors": 1.9174
+        },
+        "betrivers": {
+          "Washington Wizards": 1.8929,
+          "Toronto Raptors": 1.9259
+        },
+        "betus": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "betway": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "bovada": {
+          "Washington Wizards": 1.9091,
+          "Toronto Raptors": 1.9091
+        },
+        "codere": {
+          "WAS Wizards": 1.8333,
+          "TOR Raptors": 1.9524
+        },
+        "coderemx": {
+          "WAS Wizards": 1.8475,
+          "TOR Raptors": 1.9524
+        },
+        "courtside": {
+          "Washington Wizards": 1.9091,
+          "Toronto Raptors": 1.9709
+        },
+        "dafabet": {
+          "Washington Wizards": 1.9009,
+          "Toronto Raptors": 1.9901
+        },
+        "danskespil": {
+          "Washington Wizards": 1.8772,
+          "Toronto Raptors": 1.9434
+        },
+        "draftkings": {
+          "WAS Wizards": 1.8929,
+          "TOR Raptors": 1.9524
+        },
+        "efbet": {
+          "Washington Wizards": 1.9009,
+          "Toronto Raptors": 2.02
+        },
+        "elabet": {
+          "WAS Wizards": 1.8696,
+          "TOR Raptors": 1.9524
+        },
+        "eplay24": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9259
+        },
+        "eurobet": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 1.9009
+        },
+        "fanatics": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "fanduel": {
+          "Washington Wizards": 1.8621,
+          "Toronto Raptors": 1.9804
+        },
+        "fliff": {
+          "WAS Wizards": 1.8696,
+          "TOR Raptors": 1.9091
+        },
+        "fortuna_cz": {
+          "Washington Wizards": 1.8621,
+          "Toronto Raptors": 1.9524
+        },
+        "fortuna_pl": {
+          "Washington Wizards": 1.8403,
+          "Toronto Raptors": 1.9259
+        },
+        "germania": {
+          "Washington Wizards": 1.813,
+          "Toronto Raptors": 1.9009
+        },
+        "hardrock": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "hyperliquid": {
+          "Washington Wizards": 1.9709,
+          "Toronto Raptors": 2.02
+        },
+        "interwetten": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9524
+        },
+        "jouezsport": {
+          "Washington Wizards": 1.8,
+          "Toronto Raptors": 1.8696
+        },
+        "kalshi": {
+          "Washington Wizards": 1.9259,
+          "Toronto Raptors": 1.9615
+        },
+        "ladbrokes_be": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9524
+        },
+        "livescorebet": {
+          "Washington Wizards": 1.8929,
+          "Toronto Raptors": 1.9174
+        },
+        "lottomatica": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9259
+        },
+        "lowvig": {
+          "Washington Wizards": 1.885,
+          "Toronto Raptors": 1.9709
+        },
+        "lvbet": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9804
+        },
+        "marathon": {
+          "Washington Wizards": 1.8547,
+          "Toronto Raptors": 1.9259
+        },
+        "marcaapuestas": {
+          "WAS Wizards": 1.8696,
+          "TOR Raptors": 1.9615
+        },
+        "matchbook": {
+          "Washington Wizards": 1.9804,
+          "Toronto Raptors": 2.0
+        },
+        "meridianbet": {
+          "Washington Wizards": 1.8621,
+          "Toronto Raptors": 1.9524
+        },
+        "merkurxbet": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9524
+        },
+        "miseojeu": {
+          "Washington Wizards": 1.9009,
+          "Toronto Raptors": 2.01
+        },
+        "mozzart": {
+          "Washington Wizards": 1.813,
+          "Toronto Raptors": 2.0
+        },
+        "napoleon": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9174
+        },
+        "netbet_ro": {
+          "Washington Wizards": 1.8403,
+          "Toronto Raptors": 1.9709
+        },
+        "norsktipping": {
+          "Washington Wizards": 1.7692,
+          "Toronto Raptors": 1.8696
+        },
+        "novig": {
+          "Washington Wizards": 1.9615,
+          "Toronto Raptors": 1.9804
+        },
+        "olybet": {
+          "Washington Wizards": 1.7519,
+          "Toronto Raptors": 1.8475
+        },
+        "onexbet": {
+          "Washington Wizards": 1.9009,
+          "Toronto Raptors": 1.9615
+        },
+        "opap_retail": {
+          "Washington Wizards": 1.813,
+          "Toronto Raptors": 1.9009
+        },
+        "paddypower": {
+          "Washington Wizards": 1.9009,
+          "Toronto Raptors": 1.9009
+        },
+        "palmerbet": {
+          "Washington Wizards": 1.8772,
+          "Toronto Raptors": 1.9009
+        },
+        "pamestoixima": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "pinnacle": {
+          "Washington Wizards": 1.9346,
+          "Toronto Raptors": 1.9709
+        },
+        "placard": {
+          "Washington Wizards": 1.7812,
+          "Toronto Raptors": 1.8621
+        },
+        "playalberta": {
+          "WAS Wizards": 1.8403,
+          "TOR Raptors": 2.01
+        },
+        "playup": {
+          "Washington Wizards": 1.8621,
+          "Toronto Raptors": 1.9259
+        },
+        "pmu": {
+          "Washington Wizards": 1.8,
+          "Toronto Raptors": 1.8333
+        },
+        "polymarket": {
+          "Wizards": 1.9615,
+          "Raptors": 2.0
+        },
+        "polymarket_us": {
+          "Washington Wizards": 1.9615,
+          "Toronto Raptors": 2.0
+        },
+        "pred": {
+          "Wizards": 1.9709,
+          "Raptors": 1.9709
+        },
+        "prophetx": {
+          "Washington Wizards": 1.9524,
+          "Toronto Raptors": 2.0
+        },
+        "psk": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9524
+        },
+        "rebet": {
+          "Washington Wizards": 1.8772,
+          "Toronto Raptors": 1.9709
+        },
+        "sazka": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "sbobet": {
+          "Washington Wizards": 1.9174,
+          "Toronto Raptors": 1.9615
+        },
+        "skybet": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 1.9091
+        },
+        "smarkets": {
+          "Wizards": 1.9615,
+          "Raptors": 2.0
+        },
+        "soccerbet": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9524
+        },
+        "solverde": {
+          "Washington Wizards": 1.7812,
+          "Toronto Raptors": 1.8621
+        },
+        "sportium": {
+          "WAS Wizards": 1.8696,
+          "TOR Raptors": 1.9524
+        },
+        "sportna": {
+          "Washington Wizards": 1.8197,
+          "Toronto Raptors": 1.8772
+        },
+        "sportybet_ng": {
+          "Washington Wizards": 1.9009,
+          "Toronto Raptors": 1.9901
+        },
+        "sportzino": {
+          "WAS Wizards": 1.7692,
+          "TOR Raptors": 1.9524
+        },
+        "starsports": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 1.9524
+        },
+        "stoiximan": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "strendus": {
+          "Washington Wizards": 1.8,
+          "Toronto Raptors": 1.9615
+        },
+        "sts": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9009
+        },
+        "supabets": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 1.9091
+        },
+        "superbet_pl": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9174
+        },
+        "superbet_ro": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        },
+        "supersport": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9009
+        },
+        "sxbet": {
+          "Washington Wizards": 1.9709,
+          "Toronto Raptors": 2.0
+        },
+        "synot": {
+          "Washington Wizards": 1.8621,
+          "Toronto Raptors": 1.9524
+        },
+        "tab_au": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 2.0
+        },
+        "teapuesto": {
+          "Washington Wizards": 1.8,
+          "Toronto Raptors": 1.8696
+        },
+        "thescorebet": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 2.0
+        },
+        "thrillzz": {
+          "Washington Wizards": 1.7874,
+          "Toronto Raptors": 1.8475
+        },
+        "tipico": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 1.9259
+        },
+        "tipp3": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9524
+        },
+        "tippmix": {
+          "Washington Wizards": 1.7576,
+          "Toronto Raptors": 1.8403
+        },
+        "tonybet": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9804
+        },
+        "totalbet": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 1.9091
+        },
+        "toto": {
+          "Washington Wizards": 1.8621,
+          "Toronto Raptors": 1.9524
+        },
+        "underdog_predict": {
+          "Washington Wizards": 1.8929,
+          "Toronto Raptors": 1.9259
+        },
+        "unibet": {
+          "Washington Wizards": 1.8929,
+          "Toronto Raptors": 1.9259
+        },
+        "veikkaus": {
+          "Washington Wizards": 1.8475,
+          "Toronto Raptors": 1.9524
+        },
+        "williamhill_it": {
+          "Washington Wizards": 1.8333,
+          "Toronto Raptors": 1.9091
+        },
+        "winamax": {
+          "Washington Wizards": 1.8403,
+          "Toronto Raptors": 1.9174
+        },
+        "winmasters": {
+          "Washington Wizards": 1.8772,
+          "Toronto Raptors": 1.9524
+        },
+        "wplay": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9615
+        },
+        "youwager": {
+          "Washington Wizards": 1.8696,
+          "Toronto Raptors": 1.9524
+        }
+      }
+    },
+    {
+      "fixture_id": "1009463",
+      "sport": "NBA",
+      "match": "Oklahoma City Thunder vs Detroit Pistons (NBA)",
+      "start_time": "2026-12-23T01:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.05
+        },
+        "ballybet": {
+          "Oklahoma City Thunder": 1.7752,
+          "Detroit Pistons": 2.06
+        },
+        "bet105": {
+          "Oklahoma City Thunder": 1.8547,
+          "Detroit Pistons": 2.06
+        },
+        "bet99": {
+          "OKC Thunder": 1.8,
+          "DET Pistons": 2.05
+        },
+        "bet9ja": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.05
+        },
+        "betclic_pt": {
+          "Oklahoma City Thunder": 1.6897,
+          "Detroit Pistons": 1.9615
+        },
+        "betdex": {
+          "Oklahoma City Thunder": 1.8621,
+          "Detroit Pistons": 2.08
+        },
+        "betfair_ex": {
+          "Oklahoma City Thunder": 1.8772,
+          "Detroit Pistons": 2.1
+        },
+        "betika": {
+          "Oklahoma": 1.7812,
+          "Detroit Pistons": 2.09
+        },
+        "betmgm": {
+          "Oklahoma City Thunder": 1.8333,
+          "Detroit Pistons": 2.05
+        },
+        "betonlineag": {
+          "Oklahoma City Thunder": 1.813,
+          "Detroit Pistons": 2.03
+        },
+        "betparx": {
+          "Oklahoma City Thunder": 1.7752,
+          "Detroit Pistons": 2.06
+        },
+        "betpoint": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.05
+        },
+        "betrivers": {
+          "Oklahoma City Thunder": 1.7752,
+          "Detroit Pistons": 2.06
+        },
+        "betus": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.05
+        },
+        "betway": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.0
+        },
+        "bovada": {
+          "Oklahoma City Thunder": 1.8333,
+          "Detroit Pistons": 2.0
+        },
+        "codere": {
+          "OKC Thunder": 1.7519,
+          "DET Pistons": 2.05
+        },
+        "coderemx": {
+          "OKC Thunder": 1.7519,
+          "DET Pistons": 2.05
+        },
+        "courtside": {
+          "Oklahoma City Thunder": 1.8333,
+          "Detroit Pistons": 2.05
+        },
+        "dafabet": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.11
+        },
+        "danskespil": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.07
+        },
+        "draftkings": {
+          "OKC Thunder": 1.8197,
+          "DET Pistons": 2.03
+        },
+        "efbet": {
+          "Oklahoma City Thunder": 1.8696,
+          "Detroit Pistons": 2.06
+        },
+        "elabet": {
+          "OKC Thunder": 1.8,
+          "DET Pistons": 2.05
+        },
+        "eplay24": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.05
+        },
+        "eurobet": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.0
+        },
+        "fanatics": {
+          "Oklahoma City Thunder": 1.8333,
+          "Detroit Pistons": 2.0
+        },
+        "fanduel": {
+          "Oklahoma City Thunder": 1.8197,
+          "Detroit Pistons": 2.04
+        },
+        "fliff": {
+          "OKC Thunder": 1.7692,
+          "DET Pistons": 2.0
+        },
+        "fortuna_cz": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.06
+        },
+        "fortuna_pl": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.04
+        },
+        "germania": {
+          "Oklahoma City Thunder": 1.7576,
+          "Detroit Pistons": 1.9524
+        },
+        "hardrock": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.1
+        },
+        "heritage": {
+          "Oklahoma City Thunder": 1.8197,
+          "Detroit Pistons": 2.0
+        },
+        "hyperliquid": {
+          "Oklahoma City Thunder": 1.885,
+          "Detroit Pistons": 2.12
+        },
+        "interwetten": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.1
+        },
+        "jazzsports": {
+          "Oklahoma City Thunder": 1.8333,
+          "Detroit Pistons": 2.0
+        },
+        "jouezsport": {
+          "Oklahoma City Thunder": 1.7092,
+          "Detroit Pistons": 1.9804
+        },
+        "kalshi": {
+          "Oklahoma City Thunder": 1.8547,
+          "Detroit Pistons": 2.08
+        },
+        "ladbrokes_be": {
+          "Oklahoma City Thunder": 1.7812,
+          "Detroit Pistons": 2.05
+        },
+        "livescorebet": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.05
+        },
+        "lottomatica": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.05
+        },
+        "lowvig": {
+          "Oklahoma City Thunder": 1.8264,
+          "Detroit Pistons": 2.05
+        },
+        "lvbet": {
+          "Oklahoma City Thunder": 1.8197,
+          "Detroit Pistons": 1.9804
+        },
+        "marathon": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.04
+        },
+        "marcaapuestas": {
+          "OKC Thunder": 1.7874,
+          "DET Pistons": 2.05
+        },
+        "matchbook": {
+          "Oklahoma City Thunder": 1.8772,
+          "Detroit Pistons": 2.1
+        },
+        "meridianbet": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.06
+        },
+        "merkurxbet": {
+          "Oklahoma": 1.7692,
+          "Detroit Pistons": 2.07
+        },
+        "miseojeu": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.11
+        },
+        "mozzart": {
+          "Oklahoma City Thunder": 1.813,
+          "Detroit Pistons": 2.0
+        },
+        "napoleon": {
+          "Oklahoma City Thunder": 1.7812,
+          "Detroit Pistons": 2.02
+        },
+        "netbet_ro": {
+          "Oklahoma City Thunder": 1.8197,
+          "Detroit Pistons": 2.0
+        },
+        "norsktipping": {
+          "Oklahoma City Thunder": 1.6993,
+          "Detroit Pistons": 1.9524
+        },
+        "novig": {
+          "Oklahoma City Thunder": 1.8696,
+          "Detroit Pistons": 2.11
+        },
+        "olybet": {
+          "Oklahoma City Thunder": 1.7194,
+          "Detroit Pistons": 1.8696
+        },
+        "onexbet": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.12
+        },
+        "opap_retail": {
+          "Oklahoma City Thunder": 1.7194,
+          "Detroit Pistons": 2.0
+        },
+        "paddypower": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.0
+        },
+        "palmerbet": {
+          "Oklahoma City Thunder": 1.8197,
+          "Detroit Pistons": 2.03
+        },
+        "pamestoixima": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.07
+        },
+        "pinnacle": {
+          "Oklahoma City Thunder": 1.8547,
+          "Detroit Pistons": 2.06
+        },
+        "placard": {
+          "Oklahoma City Thunder": 1.7092,
+          "Detroit Pistons": 1.9434
+        },
+        "playalberta": {
+          "OKC Thunder": 1.7874,
+          "DET Pistons": 2.08
+        },
+        "playup": {
+          "Oklahoma City Thunder": 1.8197,
+          "Detroit Pistons": 2.0
+        },
+        "pmu": {
+          "Oklahoma City Thunder": 1.6993,
+          "Detroit Pistons": 1.9709
+        },
+        "polymarket": {
+          "Thunder": 1.8547,
+          "Pistons": 2.13
+        },
+        "polymarket_us": {
+          "Oklahoma City Thunder": 1.885,
+          "Detroit Pistons": 2.08
+        },
+        "pred": {
+          "Thunder": 1.8621,
+          "Pistons": 2.14
+        },
+        "prophetx": {
+          "Oklahoma City Thunder": 1.885,
+          "Detroit Pistons": 2.1
+        },
+        "psk": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.05
+        },
+        "rebet": {
+          "Oklahoma City Thunder": 1.7812,
+          "Detroit Pistons": 2.09
+        },
+        "sazka": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.05
+        },
+        "sbobet": {
+          "Oklahoma City Thunder": 1.8333,
+          "Detroit Pistons": 2.05
+        },
+        "skybet": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.0
+        },
+        "smarkets": {
+          "Thunder": 1.8696,
+          "Pistons": 2.1
+        },
+        "soccerbet": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.05
+        },
+        "solverde": {
+          "Oklahoma City Thunder": 1.7092,
+          "Detroit Pistons": 1.9434
+        },
+        "sportium": {
+          "OKC Thunder": 1.7692,
+          "DET Pistons": 2.05
+        },
+        "sportna": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 1.9524
+        },
+        "sportybet_ng": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.11
+        },
+        "sportzino": {
+          "OKC Thunder": 1.7407,
+          "DET Pistons": 2.0
+        },
+        "starsports": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.0
+        },
+        "stoiximan": {
+          "Oklahoma City Thunder": 1.7812,
+          "Detroit Pistons": 2.07
+        },
+        "strendus": {
+          "Oklahoma City Thunder": 1.7407,
+          "Detroit Pistons": 2.03
+        },
+        "sts": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.0
+        },
+        "supabets": {
+          "Oklahoma City Thunder": 1.7407,
+          "Detroit Pistons": 2.02
+        },
+        "superbet_pl": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.02
+        },
+        "superbet_ro": {
+          "Oklahoma City Thunder": 1.7812,
+          "Detroit Pistons": 2.05
+        },
+        "supersport": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.0
+        },
+        "sxbet": {
+          "Oklahoma City Thunder": 1.8772,
+          "Detroit Pistons": 2.11
+        },
+        "synot": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.06
+        },
+        "tab_au": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.05
+        },
+        "teapuesto": {
+          "Oklahoma City Thunder": 1.6993,
+          "Detroit Pistons": 1.9901
+        },
+        "thescorebet": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.05
+        },
+        "thrillzz": {
+          "Oklahoma City Thunder": 1.7407,
+          "Detroit Pistons": 1.9434
+        },
+        "tipico": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.05
+        },
+        "tipp3": {
+          "Oklahoma City Thunder": 1.7519,
+          "Detroit Pistons": 2.05
+        },
+        "tippmix": {
+          "Oklahoma City Thunder": 1.6803,
+          "Detroit Pistons": 1.9434
+        },
+        "tonybet": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.1
+        },
+        "totalbet": {
+          "Oklahoma City Thunder": 1.7407,
+          "Detroit Pistons": 2.02
+        },
+        "toto": {
+          "Oklahoma City Thunder": 1.7692,
+          "Detroit Pistons": 2.06
+        },
+        "underdog_predict": {
+          "Oklahoma City Thunder": 1.8264,
+          "Detroit Pistons": 2.01
+        },
+        "unibet": {
+          "Oklahoma City Thunder": 1.7752,
+          "Detroit Pistons": 2.06
+        },
+        "veikkaus": {
+          "Oklahoma City Thunder": 1.7576,
+          "Detroit Pistons": 2.05
+        },
+        "williamhill_it": {
+          "Oklahoma City Thunder": 1.7407,
+          "Detroit Pistons": 2.02
+        },
+        "winamax": {
+          "Oklahoma City Thunder": 1.7407,
+          "Detroit Pistons": 2.0
+        },
+        "winmasters": {
+          "Oklahoma City Thunder": 1.8197,
+          "Detroit Pistons": 2.02
+        },
+        "wplay": {
+          "Oklahoma City Thunder": 1.7874,
+          "Detroit Pistons": 2.05
+        },
+        "youwager": {
+          "Oklahoma City Thunder": 1.8,
+          "Detroit Pistons": 2.05
+        }
+      }
+    },
+    {
+      "fixture_id": "1007514",
+      "sport": "NBA",
+      "match": "Golden State Warriors vs Dallas Mavericks (NBA)",
+      "start_time": "2026-12-23T03:30:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.3
+        },
+        "ballybet": {
+          "Golden State Warriors": 1.6452,
+          "Dallas Mavericks": 2.28
+        },
+        "bet105": {
+          "Golden State Warriors": 1.6849,
+          "Dallas Mavericks": 2.31
+        },
+        "bet99": {
+          "GS Warriors": 1.6667,
+          "DAL Mavericks": 2.25
+        },
+        "bet9ja": {
+          "Golden State Warriors": 1.6211,
+          "Dallas Mavericks": 2.25
+        },
+        "betclic_pt": {
+          "Golden State Warriors": 1.5714,
+          "Dallas Mavericks": 2.17
+        },
+        "betdex": {
+          "Golden State Warriors": 1.6897,
+          "Dallas Mavericks": 2.3
+        },
+        "betfair_ex": {
+          "Golden State Warriors": 1.7092,
+          "Dallas Mavericks": 2.38
+        },
+        "betika": {
+          "Golden State Warriors": 1.641,
+          "Dallas Mavericks": 2.32
+        },
+        "betmgm": {
+          "Golden State Warriors": 1.625,
+          "Dallas Mavericks": 2.3
+        },
+        "betonlineag": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.3
+        },
+        "betparx": {
+          "Golden State Warriors": 1.6452,
+          "Dallas Mavericks": 2.28
+        },
+        "betpoint": {
+          "Golden State Warriors": 1.6211,
+          "Dallas Mavericks": 2.22
+        },
+        "betrivers": {
+          "Golden State Warriors": 1.6452,
+          "Dallas Mavericks": 2.28
+        },
+        "betus": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.29
+        },
+        "betway": {
+          "Golden State Warriors": 1.625,
+          "Dallas Mavericks": 2.25
+        },
+        "bovada": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.3
+        },
+        "codere": {
+          "GS Warriors": 1.6211,
+          "DAL Mavericks": 2.3
+        },
+        "coderemx": {
+          "GS Warriors": 1.6211,
+          "DAL Mavericks": 2.3
+        },
+        "courtside": {
+          "Golden State Warriors": 1.6579,
+          "Dallas Mavericks": 2.33
+        },
+        "dafabet": {
+          "Golden State Warriors": 1.641,
+          "Dallas Mavericks": 2.32
+        },
+        "danskespil": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.27
+        },
+        "draftkings": {
+          "GS Warriors": 1.6452,
+          "DAL Mavericks": 2.3
+        },
+        "efbet": {
+          "Golden State Warriors": 1.6993,
+          "Dallas Mavericks": 2.31
+        },
+        "elabet": {
+          "GS Warriors": 1.6667,
+          "DAL Mavericks": 2.25
+        },
+        "eplay24": {
+          "Golden State Warriors": 1.6211,
+          "Dallas Mavericks": 2.27
+        },
+        "eurobet": {
+          "Golden State Warriors": 1.6211,
+          "Dallas Mavericks": 2.2
+        },
+        "fanatics": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.25
+        },
+        "fanduel": {
+          "Golden State Warriors": 1.6579,
+          "Dallas Mavericks": 2.28
+        },
+        "fliff": {
+          "GS Warriors": 1.6452,
+          "DAL Mavericks": 2.25
+        },
+        "fortuna_cz": {
+          "Golden State Warriors": 1.6289,
+          "Dallas Mavericks": 2.29
+        },
+        "fortuna_pl": {
+          "Golden State Warriors": 1.6098,
+          "Dallas Mavericks": 2.26
+        },
+        "germania": {
+          "Golden State Warriors": 1.5714,
+          "Dallas Mavericks": 2.28
+        },
+        "hardrock": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.25
+        },
+        "heritage": {
+          "Golden State Warriors": 1.6369,
+          "Dallas Mavericks": 2.29
+        },
+        "hyperliquid": {
+          "Golden State Warriors": 1.7246,
+          "Dallas Mavericks": 2.38
+        },
+        "interwetten": {
+          "Golden State Warriors": 1.6289,
+          "Dallas Mavericks": 2.25
+        },
+        "jazzsports": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.29
+        },
+        "jouezsport": {
+          "Golden State Warriors": 1.5917,
+          "Dallas Mavericks": 2.15
+        },
+        "kalshi": {
+          "Golden State Warriors": 1.6944,
+          "Dallas Mavericks": 2.38
+        },
+        "ladbrokes_be": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.25
+        },
+        "livescorebet": {
+          "Golden State Warriors": 1.641,
+          "Dallas Mavericks": 2.25
+        },
+        "lottomatica": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.25
+        },
+        "lowvig": {
+          "Golden State Warriors": 1.6711,
+          "Dallas Mavericks": 2.32
+        },
+        "lvbet": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.22
+        },
+        "marathon": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.33
+        },
+        "marcaapuestas": {
+          "GS Warriors": 1.6494,
+          "DAL Mavericks": 2.28
+        },
+        "matchbook": {
+          "Golden State Warriors": 1.7194,
+          "Dallas Mavericks": 2.36
+        },
+        "meridianbet": {
+          "Golden State Warriors": 1.6289,
+          "Dallas Mavericks": 2.29
+        },
+        "merkurxbet": {
+          "Golden State Warriors": 1.6211,
+          "Dallas Mavericks": 2.3
+        },
+        "miseojeu": {
+          "Golden State Warriors": 1.6803,
+          "Dallas Mavericks": 2.28
+        },
+        "mozzart": {
+          "Golden State Warriors": 1.6211,
+          "Dallas Mavericks": 2.28
+        },
+        "napoleon": {
+          "Golden State Warriors": 1.641,
+          "Dallas Mavericks": 2.25
+        },
+        "netbet_ro": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.2
+        },
+        "norsktipping": {
+          "Golden State Warriors": 1.5714,
+          "Dallas Mavericks": 2.15
+        },
+        "novig": {
+          "Golden State Warriors": 1.7092,
+          "Dallas Mavericks": 2.38
+        },
+        "olybet": {
+          "Golden State Warriors": 1.5714,
+          "Dallas Mavericks": 2.08
+        },
+        "onexbet": {
+          "Golden State Warriors": 1.6803,
+          "Dallas Mavericks": 2.27
+        },
+        "opap_retail": {
+          "Golden State Warriors": 1.5814,
+          "Dallas Mavericks": 2.22
+        },
+        "paddypower": {
+          "Golden State Warriors": 1.6135,
+          "Dallas Mavericks": 2.25
+        },
+        "palmerbet": {
+          "Golden State Warriors": 1.6579,
+          "Dallas Mavericks": 2.27
+        },
+        "pamestoixima": {
+          "Golden State Warriors": 1.6211,
+          "Dallas Mavericks": 2.3
+        },
+        "pinnacle": {
+          "Golden State Warriors": 1.6849,
+          "Dallas Mavericks": 2.31
+        },
+        "placard": {
+          "Golden State Warriors": 1.5814,
+          "Dallas Mavericks": 2.14
+        },
+        "playalberta": {
+          "GS Warriors": 1.6211,
+          "DAL Mavericks": 2.36
+        },
+        "playup": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.25
+        },
+        "pmu": {
+          "Golden State Warriors": 1.5714,
+          "Dallas Mavericks": 2.17
+        },
+        "polymarket": {
+          "Warriors": 1.7246,
+          "Mavericks": 2.33
+        },
+        "polymarket_us": {
+          "Golden State Warriors": 1.7246,
+          "Dallas Mavericks": 2.33
+        },
+        "pred": {
+          "Warriors": 1.7299,
+          "Mavericks": 2.34
+        },
+        "prophetx": {
+          "Golden State Warriors": 1.7042,
+          "Dallas Mavericks": 2.36
+        },
+        "psk": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.3
+        },
+        "rebet": {
+          "Golden State Warriors": 1.641,
+          "Dallas Mavericks": 2.32
+        },
+        "sazka": {
+          "Golden State Warriors": 1.6289,
+          "Dallas Mavericks": 2.3
+        },
+        "sbobet": {
+          "Golden State Warriors": 1.6579,
+          "Dallas Mavericks": 2.28
+        },
+        "skybet": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.2
+        },
+        "smarkets": {
+          "Warriors": 1.7092,
+          "Mavericks": 2.34
+        },
+        "soccerbet": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.3
+        },
+        "solverde": {
+          "Golden State Warriors": 1.5814,
+          "Dallas Mavericks": 2.14
+        },
+        "sportium": {
+          "GS Warriors": 1.6211,
+          "DAL Mavericks": 2.25
+        },
+        "sportna": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.15
+        },
+        "sportybet_ng": {
+          "Golden State Warriors": 1.641,
+          "Dallas Mavericks": 2.32
+        },
+        "sportzino": {
+          "GS Warriors": 1.5882,
+          "DAL Mavericks": 2.25
+        },
+        "starsports": {
+          "Golden State Warriors": 1.6098,
+          "Dallas Mavericks": 2.25
+        },
+        "stoiximan": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.27
+        },
+        "strendus": {
+          "Golden State Warriors": 1.5917,
+          "Dallas Mavericks": 2.31
+        },
+        "sts": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.25
+        },
+        "supabets": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.24
+        },
+        "superbet_pl": {
+          "Golden State Warriors": 1.641,
+          "Dallas Mavericks": 2.22
+        },
+        "superbet_ro": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.25
+        },
+        "supersport": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.2
+        },
+        "sxbet": {
+          "Golden State Warriors": 1.7143,
+          "Dallas Mavericks": 2.36
+        },
+        "synot": {
+          "Golden State Warriors": 1.6289,
+          "Dallas Mavericks": 2.29
+        },
+        "tab_au": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.3
+        },
+        "teapuesto": {
+          "Golden State Warriors": 1.5587,
+          "Dallas Mavericks": 2.22
+        },
+        "thescorebet": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.3
+        },
+        "thrillzz": {
+          "Golden State Warriors": 1.5814,
+          "Dallas Mavericks": 2.18
+        },
+        "tipico": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.3
+        },
+        "tipp3": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.25
+        },
+        "tippmix": {
+          "Golden State Warriors": 1.5587,
+          "Dallas Mavericks": 2.14
+        },
+        "tonybet": {
+          "Golden State Warriors": 1.6289,
+          "Dallas Mavericks": 2.34
+        },
+        "totalbet": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.24
+        },
+        "toto": {
+          "Golden State Warriors": 1.6289,
+          "Dallas Mavericks": 2.29
+        },
+        "underdog_predict": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.24
+        },
+        "unibet": {
+          "Golden State Warriors": 1.6452,
+          "Dallas Mavericks": 2.28
+        },
+        "veikkaus": {
+          "Golden State Warriors": 1.6211,
+          "Dallas Mavericks": 2.28
+        },
+        "williamhill_it": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.24
+        },
+        "winamax": {
+          "Golden State Warriors": 1.5988,
+          "Dallas Mavericks": 2.25
+        },
+        "winmasters": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.28
+        },
+        "wplay": {
+          "Golden State Warriors": 1.6494,
+          "Dallas Mavericks": 2.28
+        },
+        "youwager": {
+          "Golden State Warriors": 1.6667,
+          "Dallas Mavericks": 2.3
+        }
+      }
+    },
+    {
+      "fixture_id": "1013489",
+      "sport": "NBA",
+      "match": "Orlando Magic vs Charlotte Hornets (NBA)",
+      "start_time": "2026-12-24T00:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "Orlando Magic": 1.7576,
+          "Charlotte Hornets": 2.04
+        },
+        "fliff": {
+          "ORL Magic": 1.8333,
+          "CHA Hornets": 1.9524
+        },
+        "hyperliquid": {
+          "Orlando Magic": 1.8772,
+          "Charlotte Hornets": 2.13
+        },
+        "kalshi": {
+          "Orlando Magic": 1.8547,
+          "Charlotte Hornets": 2.04
+        },
+        "novig": {
+          "Orlando Magic": 1.8547,
+          "Charlotte Hornets": 2.08
+        },
+        "polymarket": {
+          "Magic": 1.885,
+          "Hornets": 2.08
+        },
+        "polymarket_us": {
+          "Orlando Magic": 1.885,
+          "Charlotte Hornets": 2.08
+        },
+        "pred": {
+          "Magic": 1.8929,
+          "Hornets": 2.09
+        },
+        "underdog_predict": {
+          "Orlando Magic": 1.8264,
+          "Charlotte Hornets": 2.01
+        }
+      }
+    },
+    {
+      "fixture_id": "1014232",
+      "sport": "NBA",
+      "match": "Washington Wizards vs Cleveland Cavaliers (NBA)",
+      "start_time": "2026-12-24T00:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "Washington Wizards": 2.88,
+          "Cleveland Cavaliers": 1.4292
+        },
+        "hyperliquid": {
+          "Washington Wizards": 3.08,
+          "Cleveland Cavaliers": 1.4587
+        },
+        "kalshi": {
+          "Washington Wizards": 3.03,
+          "Cleveland Cavaliers": 1.4484
+        },
+        "novig": {
+          "Washington Wizards": 3.12,
+          "Cleveland Cavaliers": 1.4608
+        },
+        "polymarket": {
+          "Wizards": 3.03,
+          "Cavaliers": 1.4695
+        },
+        "polymarket_us": {
+          "Washington Wizards": 3.03,
+          "Cleveland Cavaliers": 1.4695
+        },
+        "pred": {
+          "Wizards": 3.05,
+          "Cavaliers": 1.4739
+        },
+        "underdog_predict": {
+          "Washington Wizards": 2.89,
+          "Cleveland Cavaliers": 1.4386
+        }
+      }
+    },
+    {
+      "fixture_id": "1015431",
+      "sport": "NBA",
+      "match": "Atlanta Hawks vs Detroit Pistons (NBA)",
+      "start_time": "2026-12-24T00:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "Atlanta Hawks": 1.641,
+          "Detroit Pistons": 2.34
+        },
+        "hyperliquid": {
+          "Atlanta Hawks": 1.7194,
+          "Detroit Pistons": 2.38
+        },
+        "kalshi": {
+          "Atlanta Hawks": 1.6944,
+          "Detroit Pistons": 2.38
+        },
+        "novig": {
+          "Atlanta Hawks": 1.6944,
+          "Detroit Pistons": 2.38
+        },
+        "polymarket": {
+          "Hawks": 1.6944,
+          "Pistons": 2.38
+        },
+        "polymarket_us": {
+          "Atlanta Hawks": 1.6944,
+          "Detroit Pistons": 2.38
+        },
+        "pred": {
+          "Hawks": 1.6993,
+          "Pistons": 2.39
+        },
+        "underdog_predict": {
+          "Atlanta Hawks": 1.6494,
+          "Detroit Pistons": 2.29
+        }
+      }
+    },
+    {
+      "fixture_id": "1013354",
+      "sport": "NBA",
+      "match": "New York Knicks vs Utah Jazz (NBA)",
+      "start_time": "2026-12-24T00:30:00Z",
+      "books": {
+        "betfair_ex": {
+          "New York Knicks": 1.3597,
+          "Utah Jazz": 3.35
+        },
+        "fliff": {
+          "NY Knicks": 1.3448,
+          "UTA Jazz": 3.3
+        },
+        "hyperliquid": {
+          "New York Knicks": 1.3937,
+          "Utah Jazz": 3.51
+        },
+        "kalshi": {
+          "New York Knicks": 1.3704,
+          "Utah Jazz": 3.45
+        },
+        "novig": {
+          "New York Knicks": 1.3891,
+          "Utah Jazz": 3.51
+        },
+        "polymarket": {
+          "Knicks": 1.3891,
+          "Jazz": 3.45
+        },
+        "polymarket_us": {
+          "New York Knicks": 1.3891,
+          "Utah Jazz": 3.45
+        },
+        "pred": {
+          "Knicks": 1.3922,
+          "Jazz": 3.47
+        },
+        "underdog_predict": {
+          "New York Knicks": 1.3597,
+          "Utah Jazz": 3.28
+        }
+      }
+    },
+    {
+      "fixture_id": "1013355",
+      "sport": "NBA",
+      "match": "Brooklyn Nets vs San Antonio Spurs (NBA)",
+      "start_time": "2026-12-24T00:30:00Z",
+      "books": {
+        "betfair_ex": {
+          "Brooklyn Nets": 4.8,
+          "San Antonio Spurs": 1.1799
+        },
+        "fliff": {
+          "BKN Nets": 5.0,
+          "SA Spurs": 1.1835
+        },
+        "hyperliquid": {
+          "Brooklyn Nets": 5.51,
+          "San Antonio Spurs": 1.2151
+        },
+        "kalshi": {
+          "Brooklyn Nets": 5.56,
+          "San Antonio Spurs": 1.2049
+        },
+        "novig": {
+          "Brooklyn Nets": 5.56,
+          "San Antonio Spurs": 1.1905
+        },
+        "onexbet": {
+          "Brooklyn Nets": 4.76,
+          "San Antonio Spurs": 1.2101
+        },
+        "polymarket": {
+          "Nets": 5.56,
+          "Spurs": 1.2049
+        },
+        "polymarket_us": {
+          "Brooklyn Nets": 5.56,
+          "San Antonio Spurs": 1.2049
+        },
+        "pred": {
+          "Nets": 5.32,
+          "Spurs": 1.2079
+        },
+        "sxbet": {
+          "Brooklyn Nets": 5.67,
+          "San Antonio Spurs": 1.2101
+        },
+        "underdog_predict": {
+          "Brooklyn Nets": 5.25,
+          "San Antonio Spurs": 1.1898
+        }
+      }
+    },
+    {
+      "fixture_id": "1013356",
+      "sport": "NBA",
+      "match": "Miami Heat vs Chicago Bulls (NBA)",
+      "start_time": "2026-12-24T00:30:00Z",
+      "books": {
+        "betfair_ex": {
+          "Miami Heat": 1.3096,
+          "Chicago Bulls": 3.8
+        },
+        "fliff": {
+          "MIA Heat": 1.2857,
+          "CHI Bulls": 3.7
+        },
+        "hyperliquid": {
+          "Miami Heat": 1.3268,
+          "Chicago Bulls": 3.95
+        },
+        "kalshi": {
+          "Miami Heat": 1.2985,
+          "Chicago Bulls": 3.85
+        },
+        "novig": {
+          "Miami Heat": 1.3333,
+          "Chicago Bulls": 3.77
+        },
+        "polymarket": {
+          "Heat": 1.3333,
+          "Bulls": 3.85
+        },
+        "polymarket_us": {
+          "Miami Heat": 1.3333,
+          "Chicago Bulls": 3.85
+        },
+        "pred": {
+          "Heat": 1.3367,
+          "Bulls": 3.88
+        },
+        "underdog_predict": {
+          "Miami Heat": 1.3096,
+          "Chicago Bulls": 3.66
+        }
+      }
+    },
+    {
+      "fixture_id": "1013836",
+      "sport": "NBA",
+      "match": "Boston Celtics vs Portland Trail Blazers (NBA)",
+      "start_time": "2026-12-24T00:30:00Z",
+      "books": {
+        "betfair_ex": {
+          "Boston Celtics": 1.2703,
+          "Portland Trail Blazers": 3.7
+        },
+        "fliff": {
+          "BOS Celtics": 1.3077,
+          "POR Trail Blazers": 3.55
+        },
+        "hyperliquid": {
+          "Boston Celtics": 1.3333,
+          "Portland Trail Blazers": 3.94
+        },
+        "kalshi": {
+          "Boston Celtics": 1.3155,
+          "Portland Trail Blazers": 3.85
+        },
+        "novig": {
+          "Boston Celtics": 1.3155,
+          "Portland Trail Blazers": 3.92
+        },
+        "polymarket": {
+          "Celtics": 1.3333,
+          "Trail Blazers": 3.85
+        },
+        "polymarket_us": {
+          "Boston Celtics": 1.3333,
+          "Portland Trail Blazers": 3.85
+        },
+        "pred": {
+          "Celtics": 1.3367,
+          "Trail Blazers": 3.88
+        },
+        "underdog_predict": {
+          "Boston Celtics": 1.3096,
+          "Portland Trail Blazers": 3.66
+        }
+      }
+    },
+    {
+      "fixture_id": "1015432",
+      "sport": "NBA",
+      "match": "Philadelphia 76ers vs Houston Rockets (NBA)",
+      "start_time": "2026-12-24T00:30:00Z",
+      "books": {
+        "betfair_ex": {
+          "Philadelphia 76ers": 2.26,
+          "Houston Rockets": 1.5814
+        },
+        "fliff": {
+          "PHI 76ers": 2.5,
+          "HOU Rockets": 1.5263
+        },
+        "hyperliquid": {
+          "Philadelphia 76ers": 2.57,
+          "Houston Rockets": 1.6173
+        },
+        "kalshi": {
+          "Philadelphia 76ers": 2.5,
+          "Houston Rockets": 1.5882
+        },
+        "novig": {
+          "Philadelphia 76ers": 2.63,
+          "Houston Rockets": 1.5988
+        },
+        "polymarket": {
+          "76ers": 2.56,
+          "Rockets": 1.6135
+        },
+        "polymarket_us": {
+          "Philadelphia 76ers": 2.56,
+          "Houston Rockets": 1.6135
+        },
+        "pred": {
+          "76ers": 2.58,
+          "Rockets": 1.5917
+        },
+        "underdog_predict": {
+          "Philadelphia 76ers": 2.46,
+          "Houston Rockets": 1.5682
+        }
+      }
+    },
+    {
+      "fixture_id": "1013357",
+      "sport": "NBA",
+      "match": "Milwaukee Bucks vs Minnesota Timberwolves (NBA)",
+      "start_time": "2026-12-24T01:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "Milwaukee Bucks": 4.0,
+          "Minnesota Timberwolves": 1.2299
+        },
+        "fliff": {
+          "MIL Bucks": 4.1,
+          "MIN Timberwolves": 1.2439
+        },
+        "hyperliquid": {
+          "Milwaukee Bucks": 4.56,
+          "Minnesota Timberwolves": 1.2639
+        },
+        "kalshi": {
+          "Milwaukee Bucks": 4.55,
+          "Minnesota Timberwolves": 1.266
+        },
+        "novig": {
+          "Milwaukee Bucks": 4.65,
+          "Minnesota Timberwolves": 1.25
+        },
+        "polymarket": {
+          "Bucks": 4.76,
+          "Timberwolves": 1.25
+        },
+        "polymarket_us": {
+          "Milwaukee Bucks": 4.55,
+          "Minnesota Timberwolves": 1.25
+        },
+        "pred": {
+          "Bucks": 4.39,
+          "Timberwolves": 1.2532
+        },
+        "underdog_predict": {
+          "Milwaukee Bucks": 4.31,
+          "Minnesota Timberwolves": 1.2299
+        }
+      }
+    },
+    {
+      "fixture_id": "1013358",
+      "sport": "NBA",
+      "match": "New Orleans Pelicans vs Oklahoma City Thunder (NBA)",
+      "start_time": "2026-12-24T01:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "New Orleans Pelicans": 2.18,
+          "Oklahoma City Thunder": 1.7519
+        },
+        "hyperliquid": {
+          "New Orleans Pelicans": 2.28,
+          "Oklahoma City Thunder": 1.7634
+        },
+        "kalshi": {
+          "New Orleans Pelicans": 2.27,
+          "Oklahoma City Thunder": 1.6944
+        },
+        "novig": {
+          "New Orleans Pelicans": 2.25,
+          "Oklahoma City Thunder": 1.7407
+        },
+        "polymarket": {
+          "Pelicans": 2.27,
+          "Thunder": 1.7519
+        },
+        "polymarket_us": {
+          "New Orleans Pelicans": 2.27,
+          "Oklahoma City Thunder": 1.7519
+        },
+        "pred": {
+          "Pelicans": 2.28,
+          "Thunder": 1.7299
+        },
+        "underdog_predict": {
+          "New Orleans Pelicans": 2.19,
+          "Oklahoma City Thunder": 1.6993
+        }
+      }
+    },
+    {
+      "fixture_id": "1014109",
+      "sport": "NBA",
+      "match": "Memphis Grizzlies vs Toronto Raptors (NBA)",
+      "start_time": "2026-12-24T01:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "Memphis Grizzlies": 1.4,
+          "Toronto Raptors": 3.25
+        },
+        "hyperliquid": {
+          "Memphis Grizzlies": 1.4292,
+          "Toronto Raptors": 3.29
+        },
+        "kalshi": {
+          "Memphis Grizzlies": 1.4082,
+          "Toronto Raptors": 3.33
+        },
+        "novig": {
+          "Memphis Grizzlies": 1.4484,
+          "Toronto Raptors": 3.17
+        },
+        "polymarket": {
+          "Grizzlies": 1.4292,
+          "Raptors": 3.23
+        },
+        "polymarket_us": {
+          "Memphis Grizzlies": 1.4292,
+          "Toronto Raptors": 3.23
+        },
+        "pred": {
+          "Grizzlies": 1.4329,
+          "Raptors": 3.25
+        },
+        "underdog_predict": {
+          "Memphis Grizzlies": 1.4,
+          "Toronto Raptors": 3.18
+        }
+      }
+    },
+    {
+      "fixture_id": "1015451",
+      "sport": "NBA",
+      "match": "Phoenix Suns vs Indiana Pacers (NBA)",
+      "start_time": "2026-12-24T02:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "Phoenix Suns": 1.8475,
+          "Indiana Pacers": 1.9009
+        },
+        "fliff": {
+          "PHX Suns": 1.9091,
+          "IND Pacers": 1.9091
+        },
+        "hyperliquid": {
+          "Phoenix Suns": 1.9009,
+          "Indiana Pacers": 2.06
+        },
+        "kalshi": {
+          "Phoenix Suns": 1.9259,
+          "Indiana Pacers": 2.0
+        },
+        "novig": {
+          "Phoenix Suns": 1.9259,
+          "Indiana Pacers": 2.04
+        },
+        "polymarket": {
+          "Suns": 1.9259,
+          "Pacers": 2.04
+        },
+        "polymarket_us": {
+          "Phoenix Suns": 1.9259,
+          "Indiana Pacers": 2.04
+        },
+        "pred": {
+          "Suns": 1.9346,
+          "Pacers": 2.05
+        },
+        "underdog_predict": {
+          "Phoenix Suns": 1.8547,
+          "Indiana Pacers": 1.9615
+        }
+      }
+    },
+    {
+      "fixture_id": "1013359",
+      "sport": "NBA",
+      "match": "Sacramento Kings vs Dallas Mavericks (NBA)",
+      "start_time": "2026-12-24T03:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "Sacramento Kings": 2.84,
+          "Dallas Mavericks": 1.4
+        },
+        "hyperliquid": {
+          "Sacramento Kings": 3.08,
+          "Dallas Mavericks": 1.4785
+        },
+        "kalshi": {
+          "Sacramento Kings": 3.03,
+          "Dallas Mavericks": 1.4484
+        },
+        "novig": {
+          "Sacramento Kings": 3.03,
+          "Dallas Mavericks": 1.4484
+        },
+        "polymarket_us": {
+          "Sacramento Kings": 3.03,
+          "Dallas Mavericks": 1.4695
+        },
+        "pred": {
+          "Sacramento Kings": 2.87,
+          "Mavericks": 1.4739
+        },
+        "underdog_predict": {
+          "Sacramento Kings": 2.89,
+          "Dallas Mavericks": 1.4386
+        }
+      }
+    },
+    {
+      "fixture_id": "1014110",
+      "sport": "NBA",
+      "match": "Los Angeles Lakers vs Denver Nuggets (NBA)",
+      "start_time": "2026-12-24T03:00:00Z",
+      "books": {
+        "betfair_ex": {
+          "Los Angeles Lakers": 1.4505,
+          "Denver Nuggets": 2.92
+        },
+        "fliff": {
+          "LA Lakers": 1.4545,
+          "DEN Nuggets": 2.75
+        },
+        "hyperliquid": {
+          "Los Angeles Lakers": 1.5,
+          "Denver Nuggets": 2.98
+        },
+        "kalshi": {
+          "Los Angeles Lakers": 1.4926,
+          "Denver Nuggets": 2.94
+        },
+        "novig": {
+          "Los Angeles Lakers": 1.4808,
+          "Denver Nuggets": 2.94
+        },
+        "polymarket": {
+          "Lakers": 1.4926,
+          "Nuggets": 2.94
+        },
+        "polymarket_us": {
+          "Los Angeles Lakers": 1.4926,
+          "Denver Nuggets": 2.94
+        },
+        "pred": {
+          "Lakers": 1.4975,
+          "Nuggets": 2.96
+        },
+        "underdog_predict": {
+          "Los Angeles Lakers": 1.4587,
+          "Denver Nuggets": 2.81
+        }
+      }
+    },
+    {
+      "fixture_id": "1013363",
+      "sport": "NBA",
+      "match": "Los Angeles Clippers vs Golden State Warriors (NBA)",
+      "start_time": "2026-12-24T03:30:00Z",
+      "books": {
+        "betfair_ex": {
+          "Los Angeles Clippers": 1.9804,
+          "Golden State Warriors": 1.8621
+        },
+        "hyperliquid": {
+          "Los Angeles Clippers": 2.06,
+          "Golden State Warriors": 1.9434
+        },
+        "kalshi": {
+          "Los Angeles Clippers": 2.04,
+          "Golden State Warriors": 1.885
+        },
+        "novig": {
+          "Los Angeles Clippers": 2.04,
+          "Golden State Warriors": 1.9009
+        },
+        "polymarket": {
+          "Clippers": 2.04,
+          "Warriors": 1.9259
+        },
+        "polymarket_us": {
+          "Los Angeles Clippers": 2.04,
+          "Golden State Warriors": 1.9259
+        },
+        "pred": {
+          "Clippers": 2.05,
+          "Warriors": 1.9346
+        },
+        "underdog_predict": {
+          "Los Angeles Clippers": 1.9615,
+          "Golden State Warriors": 1.8547
+        }
+      }
+    },
+    {
+      "fixture_id": "1034230",
+      "sport": "NHL",
+      "match": "Detroit Red Wings vs Toronto Maple Leafs (NHL)",
+      "start_time": "2026-12-23T00:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.25
+        },
+        "ballybet": {
+          "Detroit Red Wings": 1.6579,
+          "Toronto Maple Leafs": 2.28
+        },
+        "bet105": {
+          "Detroit Red Wings": 1.6803,
+          "Toronto Maple Leafs": 2.32
+        },
+        "bet99": {
+          "DET Red Wings": 1.6667,
+          "TOR Maple Leafs": 2.25
+        },
+        "bet9ja": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.2
+        },
+        "betclic_pt": {
+          "Detroit Red Wings": 1.6289,
+          "Toronto Maple Leafs": 2.15
+        },
+        "betdex": {
+          "Detroit Red Wings": 1.6803,
+          "Toronto Maple Leafs": 2.32
+        },
+        "betfair_ex": {
+          "Detroit Red Wings": 1.6993,
+          "Toronto Maple Leafs": 2.38
+        },
+        "betika": {
+          "Detroit": 1.6803,
+          "Toronto": 2.25
+        },
+        "betmgm": {
+          "Detroit Red Wings": 1.6452,
+          "Toronto Maple Leafs": 2.25
+        },
+        "betonlineag": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.32
+        },
+        "betparx": {
+          "Detroit Red Wings": 1.6579,
+          "Toronto Maple Leafs": 2.28
+        },
+        "betrivers": {
+          "Detroit Red Wings": 1.6579,
+          "Toronto Maple Leafs": 2.28
+        },
+        "betus": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.29
+        },
+        "betway_za": {
+          "Detroit Red Wings": 1.6098,
+          "Toronto Maple Leafs": 2.18
+        },
+        "bovada": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.3
+        },
+        "coderemx": {
+          "DET Red Wings": 1.6711,
+          "TOR Maple Leafs": 2.25
+        },
+        "courtside": {
+          "Detroit Red Wings": 1.6579,
+          "Toronto Maple Leafs": 2.33
+        },
+        "dafabet": {
+          "Detroit Red Wings": 1.6803,
+          "Toronto Maple Leafs": 2.25
+        },
+        "danskespil": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.25
+        },
+        "draftkings": {
+          "DET Red Wings": 1.6452,
+          "TOR Maple Leafs": 2.3
+        },
+        "efbet": {
+          "Detroit Red Wings": 1.6711,
+          "Toronto Maple Leafs": 2.27
+        },
+        "elabet": {
+          "DET Red Wings": 1.6667,
+          "TOR Maple Leafs": 2.25
+        },
+        "fanatics": {
+          "Detroit Red Wings": 1.6452,
+          "Toronto Maple Leafs": 2.3
+        },
+        "fanduel": {
+          "Detroit Red Wings": 1.6579,
+          "Toronto Maple Leafs": 2.26
+        },
+        "fliff": {
+          "DET Red Wings": 1.6452,
+          "TOR Maple Leafs": 2.25
+        },
+        "fortuna_cz": {
+          "Detroit Red Wings": 1.6579,
+          "Toronto Maple Leafs": 2.23
+        },
+        "fortuna_pl": {
+          "Detroit Red Wings": 1.641,
+          "Toronto Maple Leafs": 2.18
+        },
+        "hardrock": {
+          "Detroit Red Wings": 1.6897,
+          "Toronto Maple Leafs": 2.25
+        },
+        "heritage": {
+          "Detroit Red Wings": 1.6849,
+          "Toronto Maple Leafs": 2.32
+        },
+        "jazzsports": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.29
+        },
+        "jouezsport": {
+          "Detroit Red Wings": 1.6098,
+          "Toronto Maple Leafs": 2.15
+        },
+        "kalshi": {
+          "Detroit": 1.6667,
+          "Toronto": 2.38
+        },
+        "lowvig": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.32
+        },
+        "lvbet": {
+          "Detroit Red Wings": 1.6211,
+          "Toronto Maple Leafs": 2.25
+        },
+        "marcaapuestas": {
+          "DET Red Wings": 1.6667,
+          "TOR Maple Leafs": 2.25
+        },
+        "matchbook": {
+          "Detroit Red Wings": 1.6993,
+          "Toronto Maple Leafs": 2.38
+        },
+        "netbet_ro": {
+          "Detroit Red Wings": 1.6098,
+          "Toronto Maple Leafs": 2.2
+        },
+        "norsktipping": {
+          "Detroit Red Wings": 1.6211,
+          "Toronto Maple Leafs": 2.15
+        },
+        "novibet": {
+          "DET Red Wings": 1.6289,
+          "TOR Maple Leafs": 2.3
+        },
+        "novig": {
+          "Detroit Red Wings": 1.6944,
+          "Toronto Maple Leafs": 2.41
+        },
+        "olybet": {
+          "Detroit Red Wings": 1.5587,
+          "Toronto Maple Leafs": 2.07
+        },
+        "opap_retail": {
+          "Detroit Red Wings": 1.6098,
+          "Toronto Maple Leafs": 2.12
+        },
+        "paddypower": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.25
+        },
+        "palmerbet": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.25
+        },
+        "pamestoixima": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.2
+        },
+        "pinnacle": {
+          "Detroit Red Wings": 1.6803,
+          "Toronto Maple Leafs": 2.32
+        },
+        "placard": {
+          "Detroit Red Wings": 1.5714,
+          "Toronto Maple Leafs": 2.1
+        },
+        "playup": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.25
+        },
+        "pmu": {
+          "Detroit Red Wings": 1.5405,
+          "Toronto Maple Leafs": 2.12
+        },
+        "polymarket": {
+          "Detroit Red Wings": 1.6944,
+          "Toronto Maple Leafs": 2.38
+        },
+        "polymarket_us": {
+          "Red Wings": 1.6944,
+          "Maple Leafs": 2.38
+        },
+        "prophetx": {
+          "Detroit Red Wings": 1.6944,
+          "Toronto Maple Leafs": 2.42
+        },
+        "rebet": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.23
+        },
+        "sazka": {
+          "Detroit Red Wings": 1.6711,
+          "Toronto Maple Leafs": 2.25
+        },
+        "skybet": {
+          "Detroit Red Wings": 1.6135,
+          "Toronto Maple Leafs": 2.2
+        },
+        "smarkets": {
+          "Red Wings": 1.6494,
+          "Maple Leafs": 2.34
+        },
+        "sportna": {
+          "Detroit": 1.6289,
+          "Toronto": 2.08
+        },
+        "sportybet_ng": {
+          "Detroit Red Wings": 1.6803,
+          "Toronto Maple Leafs": 2.25
+        },
+        "sportzino": {
+          "DET Red Wings": 1.6452,
+          "TOR Maple Leafs": 2.15
+        },
+        "starsports": {
+          "Detroit Red Wings": 1.6098,
+          "Toronto Maple Leafs": 2.25
+        },
+        "stoiximan": {
+          "Detroit Red Wings": 1.6211,
+          "Toronto Maple Leafs": 2.25
+        },
+        "sts": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.2
+        },
+        "supabets": {
+          "Detroit Red Wings": 1.641,
+          "Toronto Maple Leafs": 2.18
+        },
+        "superbet_pl": {
+          "Detroit Red Wings": 1.6211,
+          "Toronto Maple Leafs": 2.27
+        },
+        "superbet_ro": {
+          "Detroit Red Wings": 1.6211,
+          "Toronto Maple Leafs": 2.27
+        },
+        "supersport": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.2
+        },
+        "sxbet": {
+          "Detroit Red Wings": 1.7042,
+          "Toronto Maple Leafs": 2.39
+        },
+        "synot": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.2
+        },
+        "tab_au": {
+          "Detroit": 1.6494,
+          "Toronto": 2.25
+        },
+        "teapuesto": {
+          "Detroit Red Wings": 1.6289,
+          "Toronto Maple Leafs": 2.1
+        },
+        "thescorebet": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.3
+        },
+        "thrillzz": {
+          "Detroit Red Wings": 1.5814,
+          "Toronto Maple Leafs": 2.19
+        },
+        "tipico": {
+          "Detroit Red Wings": 1.5988,
+          "Toronto Maple Leafs": 2.2
+        },
+        "tipp3": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.2
+        },
+        "tippmix": {
+          "Detroit Red Wings": 1.5917,
+          "Toronto Maple Leafs": 2.08
+        },
+        "tonybet": {
+          "Detroit Red Wings": 1.6711,
+          "Toronto Maple Leafs": 2.22
+        },
+        "totalbet": {
+          "Detroit Red Wings": 1.6098,
+          "Toronto Maple Leafs": 2.13
+        },
+        "toto": {
+          "Detroit Red Wings": 1.6897,
+          "Toronto Maple Leafs": 2.25
+        },
+        "underdog_predict": {
+          "Detroit Red Wings": 1.6494,
+          "Toronto Maple Leafs": 2.29
+        },
+        "unibet": {
+          "Detroit Red Wings": 1.6579,
+          "Toronto Maple Leafs": 2.28
+        },
+        "veikkaus": {
+          "Detroit Red Wings": 1.7194,
+          "Toronto Maple Leafs": 2.12
+        },
+        "winmasters": {
+          "Detroit Red Wings": 1.641,
+          "Toronto Maple Leafs": 2.25
+        },
+        "youwager": {
+          "Detroit Red Wings": 1.6667,
+          "Toronto Maple Leafs": 2.3
+        }
+      }
+    },
+    {
+      "fixture_id": "1034231",
+      "sport": "NHL",
+      "match": "New York Rangers vs New Jersey Devils (NHL)",
+      "start_time": "2026-12-23T00:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.6211
+        },
+        "ballybet": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.6173
+        },
+        "bet105": {
+          "New York Rangers": 2.44,
+          "New Jersey Devils": 1.625
+        },
+        "bet99": {
+          "NY Rangers": 2.3,
+          "NJ Devils": 1.6452
+        },
+        "bet9ja": {
+          "New York Rangers": 2.25,
+          "New Jersey Devils": 1.6211
+        },
+        "betclic_pt": {
+          "New York Rangers": 2.2,
+          "New Jersey Devils": 1.5988
+        },
+        "betdex": {
+          "New York Rangers": 2.44,
+          "New Jersey Devils": 1.6289
+        },
+        "betfair_ex": {
+          "New York Rangers": 2.48,
+          "New Jersey Devils": 1.641
+        },
+        "betika": {
+          "NY Rangers": 2.31,
+          "New Jersey Devils": 1.6494
+        },
+        "betmgm": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.625
+        },
+        "betonlineag": {
+          "New York Rangers": 2.36,
+          "New Jersey Devils": 1.6452
+        },
+        "betparx": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.6173
+        },
+        "betrivers": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.6173
+        },
+        "betus": {
+          "New York Rangers": 2.34,
+          "New Jersey Devils": 1.6452
+        },
+        "betway_za": {
+          "New York Rangers": 2.24,
+          "New Jersey Devils": 1.5814
+        },
+        "bovada": {
+          "New York Rangers": 2.4,
+          "New Jersey Devils": 1.6061
+        },
+        "coderemx": {
+          "NY Rangers": 2.3,
+          "NJ Devils": 1.6211
+        },
+        "courtside": {
+          "New York Rangers": 2.39,
+          "New Jersey Devils": 1.6289
+        },
+        "dafabet": {
+          "New York Rangers": 2.31,
+          "New Jersey Devils": 1.6494
+        },
+        "danskespil": {
+          "New York Rangers": 2.32,
+          "New Jersey Devils": 1.6098
+        },
+        "draftkings": {
+          "NY Rangers": 2.36,
+          "NJ Devils": 1.6173
+        },
+        "efbet": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.6211
+        },
+        "elabet": {
+          "NY Rangers": 2.3,
+          "NJ Devils": 1.6452
+        },
+        "fanatics": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.6061
+        },
+        "fanduel": {
+          "New York Rangers": 2.32,
+          "New Jersey Devils": 1.625
+        },
+        "fliff": {
+          "NY Rangers": 2.35,
+          "NJ Devils": 1.6061
+        },
+        "fortuna_cz": {
+          "NY Rangers": 2.28,
+          "New Jersey Devils": 1.6289
+        },
+        "fortuna_pl": {
+          "New York Rangers": 2.23,
+          "New Jersey Devils": 1.6098
+        },
+        "hardrock": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.6667
+        },
+        "heritage": {
+          "New York Rangers": 2.39,
+          "New Jersey Devils": 1.6536
+        },
+        "jazzsports": {
+          "New York Rangers": 2.36,
+          "New Jersey Devils": 1.625
+        },
+        "jouezsport": {
+          "New York Rangers": 2.2,
+          "New Jersey Devils": 1.5714
+        },
+        "kalshi": {
+          "New York Rangers": 2.5,
+          "New Jersey": 1.641
+        },
+        "lowvig": {
+          "New York Rangers": 2.36,
+          "New Jersey Devils": 1.6452
+        },
+        "lvbet": {
+          "New York Rangers": 2.32,
+          "New Jersey Devils": 1.5988
+        },
+        "marcaapuestas": {
+          "NYR Rangers": 2.35,
+          "NJ Devils": 1.6135
+        },
+        "matchbook": {
+          "New York Rangers": 2.48,
+          "New Jersey Devils": 1.641
+        },
+        "netbet_ro": {
+          "New York Rangers": 2.28,
+          "New Jersey Devils": 1.5714
+        },
+        "norsktipping": {
+          "New York Rangers": 2.2,
+          "New Jersey Devils": 1.5988
+        },
+        "novibet": {
+          "NY Rangers": 2.33,
+          "NJ Devils": 1.6098
+        },
+        "novig": {
+          "New York Rangers": 2.5,
+          "New Jersey Devils": 1.6536
+        },
+        "olybet": {
+          "New York Rangers": 2.15,
+          "New Jersey Devils": 1.5208
+        },
+        "opap_retail": {
+          "New York Rangers": 2.18,
+          "New Jersey Devils": 1.5814
+        },
+        "paddypower": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.6135
+        },
+        "palmerbet": {
+          "New York Rangers": 2.31,
+          "New Jersey Devils": 1.6211
+        },
+        "pamestoixima": {
+          "New York Rangers": 2.25,
+          "New Jersey Devils": 1.6211
+        },
+        "pinnacle": {
+          "New York Rangers": 2.44,
+          "New Jersey Devils": 1.625
+        },
+        "placard": {
+          "New York Rangers": 2.15,
+          "New Jersey Devils": 1.5495
+        },
+        "playup": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.6289
+        },
+        "pmu": {
+          "New York Rangers": 2.18,
+          "New Jersey Devils": 1.5
+        },
+        "polymarket": {
+          "New York Rangers": 2.44,
+          "New Jersey Devils": 1.6667
+        },
+        "polymarket_us": {
+          "Rangers": 2.5,
+          "Devils": 1.641
+        },
+        "prophetx": {
+          "New York Rangers": 2.5,
+          "New Jersey Devils": 1.6579
+        },
+        "rebet": {
+          "New York Rangers": 2.28,
+          "New Jersey Devils": 1.6329
+        },
+        "sazka": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.6289
+        },
+        "skybet": {
+          "New York Rangers": 2.2,
+          "New Jersey Devils": 1.6135
+        },
+        "smarkets": {
+          "Rangers": 2.48,
+          "Devils": 1.641
+        },
+        "sportium": {
+          "NY Rangers": 2.25,
+          "NJ Devils": 1.6098
+        },
+        "sportna": {
+          "NY Rangers": 2.17,
+          "New Jersey": 1.5917
+        },
+        "sportybet_ng": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.6494
+        },
+        "sportzino": {
+          "NY Rangers": 2.25,
+          "NJ Devils": 1.5882
+        },
+        "starsports": {
+          "New York Rangers": 2.25,
+          "New Jersey Devils": 1.6098
+        },
+        "stoiximan": {
+          "New York Rangers": 2.22,
+          "New Jersey Devils": 1.6494
+        },
+        "sts": {
+          "New York Rangers": 2.25,
+          "New Jersey Devils": 1.6211
+        },
+        "supabets": {
+          "New York Rangers": 2.23,
+          "New Jersey Devils": 1.6098
+        },
+        "superbet_pl": {
+          "New York Rangers": 2.32,
+          "New Jersey Devils": 1.5917
+        },
+        "superbet_ro": {
+          "New York Rangers": 2.32,
+          "New Jersey Devils": 1.5917
+        },
+        "supersport": {
+          "NY Rangers": 2.25,
+          "New Jersey Devils": 1.5988
+        },
+        "sxbet": {
+          "New York Rangers": 2.48,
+          "New Jersey Devils": 1.6579
+        },
+        "synot": {
+          "New York Rangers": 2.26,
+          "New Jersey Devils": 1.6211
+        },
+        "tab_au": {
+          "NY Rangers": 2.3,
+          "New Jersey": 1.6211
+        },
+        "teapuesto": {
+          "New York Rangers": 2.18,
+          "New Jersey Devils": 1.5814
+        },
+        "thescorebet": {
+          "New York Rangers": 2.4,
+          "New Jersey Devils": 1.6061
+        },
+        "thrillzz": {
+          "New York Rangers": 2.24,
+          "New Jersey Devils": 1.5587
+        },
+        "tipico": {
+          "New York Rangers": 2.25,
+          "New Jersey Devils": 1.5495
+        },
+        "tipp3": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.5988
+        },
+        "tippmix": {
+          "New York Rangers": 2.13,
+          "New Jersey Devils": 1.5587
+        },
+        "tonybet": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.6289
+        },
+        "totalbet": {
+          "New York Rangers": 2.18,
+          "New Jersey Devils": 1.5814
+        },
+        "toto": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.6711
+        },
+        "underdog_predict": {
+          "New York Rangers": 2.4,
+          "New Jersey Devils": 1.6173
+        },
+        "unibet": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.6173
+        },
+        "veikkaus": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.5917
+        },
+        "winmasters": {
+          "New York Rangers": 2.3,
+          "New Jersey Devils": 1.5988
+        },
+        "youwager": {
+          "New York Rangers": 2.35,
+          "New Jersey Devils": 1.6452
+        }
+      }
+    },
+    {
+      "fixture_id": "1034232",
+      "sport": "NHL",
+      "match": "New York Islanders vs Boston Bruins (NHL)",
+      "start_time": "2026-12-23T00:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.8475
+        },
+        "ballybet": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.9091
+        },
+        "bet105": {
+          "New York Islanders": 2.02,
+          "Boston Bruins": 1.8929
+        },
+        "bet99": {
+          "NY Islanders": 1.9524,
+          "BOS Bruins": 1.8696
+        },
+        "bet9ja": {
+          "New York Islanders": 1.9174,
+          "Boston Bruins": 1.8475
+        },
+        "betclic_pt": {
+          "New York Islanders": 1.8772,
+          "Boston Bruins": 1.8197
+        },
+        "betdex": {
+          "New York Islanders": 2.02,
+          "Boston Bruins": 1.9009
+        },
+        "betfair_ex": {
+          "New York Islanders": 2.06,
+          "Boston Bruins": 1.9259
+        },
+        "betika": {
+          "NY Islanders": 1.9615,
+          "Boston": 1.8929
+        },
+        "betmgm": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        },
+        "betonlineag": {
+          "New York Islanders": 2.01,
+          "Boston Bruins": 1.8696
+        },
+        "betparx": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.9091
+        },
+        "betrivers": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.9091
+        },
+        "betus": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        },
+        "betway_za": {
+          "New York Islanders": 1.8772,
+          "Boston Bruins": 1.8197
+        },
+        "bovada": {
+          "New York Islanders": 1.9709,
+          "Boston Bruins": 1.8547
+        },
+        "coderemx": {
+          "NY Islanders": 1.9524,
+          "BOS Bruins": 1.8772
+        },
+        "courtside": {
+          "New York Islanders": 1.9709,
+          "Boston Bruins": 1.885
+        },
+        "dafabet": {
+          "New York Islanders": 1.9615,
+          "Boston Bruins": 1.8929
+        },
+        "danskespil": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.8772
+        },
+        "draftkings": {
+          "NY Islanders": 1.9524,
+          "BOS Bruins": 1.8696
+        },
+        "efbet": {
+          "New York Islanders": 2.02,
+          "Boston Bruins": 1.9434
+        },
+        "elabet": {
+          "NY Islanders": 1.9524,
+          "BOS Bruins": 1.8696
+        },
+        "fanatics": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        },
+        "fanduel": {
+          "New York Islanders": 1.9434,
+          "Boston Bruins": 1.885
+        },
+        "fliff": {
+          "NY Islanders": 1.9524,
+          "BOS Bruins": 1.8696
+        },
+        "fortuna_cz": {
+          "NY Islanders": 1.9434,
+          "Boston Bruins": 1.8696
+        },
+        "fortuna_pl": {
+          "New York Islanders": 1.9091,
+          "Boston Bruins": 1.8403
+        },
+        "hardrock": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        },
+        "heritage": {
+          "New York Islanders": 1.9709,
+          "Boston Bruins": 1.9346
+        },
+        "jazzsports": {
+          "New York Islanders": 2.0,
+          "Boston Bruins": 1.8333
+        },
+        "jouezsport": {
+          "New York Islanders": 1.8696,
+          "Boston Bruins": 1.8333
+        },
+        "kalshi": {
+          "New York Islanders": 2.04,
+          "Boston": 1.9259
+        },
+        "lowvig": {
+          "New York Islanders": 2.01,
+          "Boston Bruins": 1.8696
+        },
+        "lvbet": {
+          "New York Islanders": 1.9174,
+          "Boston Bruins": 1.8475
+        },
+        "marcaapuestas": {
+          "NYI Islanders": 1.9524,
+          "BOS Bruins": 1.8696
+        },
+        "matchbook": {
+          "New York Islanders": 2.06,
+          "Boston Bruins": 1.9259
+        },
+        "netbet_ro": {
+          "New York Islanders": 1.8929,
+          "Boston Bruins": 1.8333
+        },
+        "norsktipping": {
+          "New York Islanders": 1.8696,
+          "Boston Bruins": 1.8197
+        },
+        "novibet": {
+          "NY Islanders": 1.9009,
+          "BOS Bruins": 1.9009
+        },
+        "novig": {
+          "New York Islanders": 2.06,
+          "Boston Bruins": 1.9259
+        },
+        "olybet": {
+          "New York Islanders": 1.8,
+          "Boston Bruins": 1.7407
+        },
+        "opap_retail": {
+          "New York Islanders": 1.8696,
+          "Boston Bruins": 1.8
+        },
+        "paddypower": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        },
+        "palmerbet": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.8696
+        },
+        "pamestoixima": {
+          "New York Islanders": 1.9174,
+          "Boston Bruins": 1.8475
+        },
+        "pinnacle": {
+          "New York Islanders": 2.02,
+          "Boston Bruins": 1.8929
+        },
+        "placard": {
+          "New York Islanders": 1.8333,
+          "Boston Bruins": 1.7692
+        },
+        "playup": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        },
+        "pmu": {
+          "New York Islanders": 1.7874,
+          "Boston Bruins": 1.7692
+        },
+        "polymarket": {
+          "New York Islanders": 2.0,
+          "Boston Bruins": 1.9615
+        },
+        "polymarket_us": {
+          "Islanders": 2.04,
+          "Bruins": 1.9259
+        },
+        "prophetx": {
+          "New York Islanders": 2.07,
+          "Boston Bruins": 1.9091
+        },
+        "rebet": {
+          "New York Islanders": 1.9346,
+          "Boston Bruins": 1.8696
+        },
+        "sazka": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.8696
+        },
+        "skybet": {
+          "New York Islanders": 1.8333,
+          "Boston Bruins": 1.8333
+        },
+        "smarkets": {
+          "Islanders": 2.02,
+          "Bruins": 1.9009
+        },
+        "sportium": {
+          "NY Islanders": 1.9009,
+          "BOS Bruins": 1.8475
+        },
+        "sportna": {
+          "NY Islanders": 1.8403,
+          "Boston": 1.8403
+        },
+        "sportybet_ng": {
+          "New York Islanders": 1.9615,
+          "Boston Bruins": 1.9009
+        },
+        "sportzino": {
+          "NY Islanders": 1.9091,
+          "BOS Bruins": 1.8
+        },
+        "starsports": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8333
+        },
+        "stoiximan": {
+          "New York Islanders": 1.8197,
+          "Boston Bruins": 1.9524
+        },
+        "sts": {
+          "New York Islanders": 1.9009,
+          "Boston Bruins": 1.8475
+        },
+        "supabets": {
+          "New York Islanders": 1.9009,
+          "Boston Bruins": 1.8403
+        },
+        "superbet_pl": {
+          "New York Islanders": 1.9009,
+          "Boston Bruins": 1.8772
+        },
+        "superbet_ro": {
+          "New York Islanders": 1.9009,
+          "Boston Bruins": 1.8772
+        },
+        "supersport": {
+          "New York Islanders": 1.9009,
+          "Boston Bruins": 1.8475
+        },
+        "sxbet": {
+          "New York Islanders": 2.06,
+          "Boston Bruins": 1.9259
+        },
+        "synot": {
+          "New York Islanders": 1.9174,
+          "Boston Bruins": 1.8475
+        },
+        "tab_au": {
+          "NY Islanders": 1.9524,
+          "Boston": 1.8475
+        },
+        "teapuesto": {
+          "New York Islanders": 1.8696,
+          "Boston Bruins": 1.8
+        },
+        "thescorebet": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        },
+        "thrillzz": {
+          "New York Islanders": 1.8621,
+          "Boston Bruins": 1.8197
+        },
+        "tipico": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.7692
+        },
+        "tipp3": {
+          "New York Islanders": 1.9009,
+          "Boston Bruins": 1.8475
+        },
+        "tippmix": {
+          "New York Islanders": 1.8333,
+          "Boston Bruins": 1.7692
+        },
+        "tonybet": {
+          "New York Islanders": 1.9709,
+          "Boston Bruins": 1.8403
+        },
+        "totalbet": {
+          "New York Islanders": 1.8696,
+          "Boston Bruins": 1.8
+        },
+        "toto": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        },
+        "underdog_predict": {
+          "New York Islanders": 1.9615,
+          "Boston Bruins": 1.8547
+        },
+        "unibet": {
+          "New York Islanders": 1.9259,
+          "Boston Bruins": 1.9091
+        },
+        "veikkaus": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8475
+        },
+        "winmasters": {
+          "New York Islanders": 1.9615,
+          "Boston Bruins": 1.8403
+        },
+        "youwager": {
+          "New York Islanders": 1.9524,
+          "Boston Bruins": 1.8696
+        }
+      }
+    },
+    {
+      "fixture_id": "1034233",
+      "sport": "NHL",
+      "match": "Columbus Blue Jackets vs Montreal Canadiens (NHL)",
+      "start_time": "2026-12-23T00:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Columbus Blue Jackets": 2.35,
+          "Montreal Canadiens": 1.5988
+        },
+        "ballybet": {
+          "Columbus Blue Jackets": 2.38,
+          "Montreal Canadiens": 1.6061
+        },
+        "bet105": {
+          "Columbus Blue Jackets": 2.47,
+          "Montreal Canadiens": 1.6098
+        },
+        "bet99": {
+          "Columbus Blue Jackets": 2.35,
+          "MTL Canadiens": 1.625
+        },
+        "bet9ja": {
+          "Columbus Blue Jackets": 2.3,
+          "Montreal Canadiens": 1.5988
+        },
+        "betclic_pt": {
+          "Columbus Blue Jackets": 2.24,
+          "Montreal Canadiens": 1.5814
+        },
+        "betdex": {
+          "Columbus Blue Jackets": 2.48,
+          "Montreal Canadiens": 1.6211
+        },
+        "betfair_ex": {
+          "Columbus Blue Jackets": 2.46,
+          "Montreal Canadiens": 1.6494
+        },
+        "betika": {
+          "Columbus": 2.34,
+          "Montreal": 1.6289
+        },
+        "betmgm": {
+          "Columbus Blue Jackets": 2.4,
+          "Montreal Canadiens": 1.5882
+        },
+        "betonlineag": {
+          "Columbus Blue Jackets": 2.41,
+          "Montreal Canadiens": 1.625
+        },
+        "betparx": {
+          "Columbus Blue Jackets": 2.38,
+          "Montreal Canadiens": 1.6061
+        },
+        "betrivers": {
+          "Columbus Blue Jackets": 2.38,
+          "Montreal Canadiens": 1.6061
+        },
+        "betus": {
+          "Columbus Blue Jackets": 2.38,
+          "Montreal Canadiens": 1.625
+        },
+        "betway_za": {
+          "Columbus Blue Jackets": 2.27,
+          "Montreal Canadiens": 3.5587
+        },
+        "bovada": {
+          "Columbus Blue Jackets": 2.45,
+          "Montreal Canadiens": 1.5882
+        },
+        "coderemx": {
+          "Columbus Blue Jackets": 2.3,
+          "Montreal Canadiens": 1.6211
+        },
+        "courtside": {
+          "Columbus Blue Jackets": 2.39,
+          "Montreal Canadiens": 1.6289
+        },
+        "dafabet": {
+          "Columbus Blue Jackets": 2.34,
+          "Montreal Canadiens": 1.6289
+        },
+        "danskespil": {
+          "Columbus Blue Jackets": 2.33,
+          "Montreal Canadiens": 1.6098
+        },
+        "draftkings": {
+          "CBJ Blue Jackets": 2.36,
+          "MTL Canadiens": 1.6173
+        },
+        "efbet": {
+          "Columbus Blue Jackets": 2.4,
+          "Montreal Canadiens": 1.5988
+        },
+        "elabet": {
+          "Columbus Blue Jackets": 2.35,
+          "MTL Canadiens": 1.625
+        },
+        "fanatics": {
+          "Columbus Blue Jackets": 2.35,
+          "Montreal Canadiens": 1.6061
+        },
+        "fanduel": {
+          "Columbus Blue Jackets": 2.36,
+          "Montreal Canadiens": 1.6098
+        },
+        "fliff": {
+          "CBJ Blue Jackets": 2.4,
+          "MTL Canadiens": 1.5882
+        },
+        "fortuna_cz": {
+          "Columbus Blue Jackets": 2.32,
+          "Montreal Canadiens": 1.6211
+        },
+        "fortuna_pl": {
+          "Columbus Blue Jackets": 2.28,
+          "Montreal Canadiens": 1.5988
+        },
+        "hardrock": {
+          "Columbus Blue Jackets": 2.35,
+          "Montreal Canadiens": 1.625
+        },
+        "heritage": {
+          "Columbus Blue Jackets": 2.4,
+          "Montreal Canadiens": 1.641
+        },
+        "jazzsports": {
+          "Columbus Blue Jackets": 2.38,
+          "Montreal Canadiens": 1.625
+        },
+        "jouezsport": {
+          "Columbus Blue Jackets": 2.25,
+          "Montreal Canadiens": 1.5714
+        },
+        "kalshi": {
+          "Columbus": 2.5,
+          "Montreal": 1.641
+        },
+        "lowvig": {
+          "Columbus Blue Jackets": 2.41,
+          "Montreal Canadiens": 1.625
+        },
+        "lvbet": {
+          "Columbus Blue Jackets": 2.35,
+          "Montreal Canadiens": 1.5714
+        },
+        "marcaapuestas": {
+          "CBJ Blue Jackets": 2.35,
+          "MTL Canadiens": 1.6135
+        },
+        "matchbook": {
+          "Columbus Blue Jackets": 2.46,
+          "Montreal Canadiens": 1.6494
+        },
+        "netbet_ro": {
+          "Columbus Blue Jackets": 2.3,
+          "Montreal Canadiens": 1.5587
+        },
+        "norsktipping": {
+          "Columbus Blue Jackets": 2.25,
+          "Montreal Canadiens": 1.5714
+        },
+        "novibet": {
+          "Columbus Blue Jackets": 2.4,
+          "Montreal Canadiens": 1.5814
+        },
+        "novig": {
+          "Columbus Blue Jackets": 2.5,
+          "Montreal Canadiens": 1.6536
+        },
+        "olybet": {
+          "Columbus Blue Jackets": 2.19,
+          "Montreal Canadiens": 1.5
+        },
+        "opap_retail": {
+          "Columbus Blue Jackets": 2.22,
+          "Montreal Canadiens": 1.5714
+        },
+        "paddypower": {
+          "Columbus Blue Jackets": 2.4,
+          "Montreal Canadiens": 1.6061
+        },
+        "palmerbet": {
+          "Columbus Blue Jackets": 2.36,
+          "Montreal Canadiens": 1.5988
+        },
+        "pamestoixima": {
+          "Columbus Blue Jackets": 2.3,
+          "Montreal Canadiens": 1.5988
+        },
+        "pinnacle": {
+          "Columbus Blue Jackets": 2.47,
+          "Montreal Canadiens": 1.6098
+        },
+        "placard": {
+          "Columbus Blue Jackets": 2.15,
+          "Montreal Canadiens": 1.5495
+        },
+        "playup": {
+          "Columbus Blue Jackets": 2.3,
+          "Montreal Canadiens": 1.6289
+        },
+        "pmu": {
+          "Columbus Blue Jackets": 2.2,
+          "Montreal Canadiens": 1.4902
+        },
+        "polymarket": {
+          "Columbus Blue Jackets": 2.5,
+          "Montreal Canadiens": 1.641
+        },
+        "polymarket_us": {
+          "Blue Jackets": 2.5,
+          "Canadiens": 1.641
+        },
+        "prophetx": {
+          "Columbus Blue Jackets": 2.5,
+          "Montreal Canadiens": 1.641
+        },
+        "rebet": {
+          "Columbus Blue Jackets": 2.32,
+          "Montreal Canadiens": 1.6173
+        },
+        "sazka": {
+          "Columbus Blue Jackets": 2.3,
+          "Montreal Canadiens": 1.6098
+        },
+        "skybet": {
+          "Columbus Blue Jackets": 2.25,
+          "Montreal Canadiens": 1.5714
+        },
+        "smarkets": {
+          "Blue Jackets": 2.48,
+          "Canadiens": 1.6211
+        },
+        "sportium": {
+          "CBJ Blue Jackets": 2.25,
+          "MTL Canadiens": 1.5988
+        },
+        "sportna": {
+          "Columbus": 2.21,
+          "Montreal": 1.5587
+        },
+        "sportybet_ng": {
+          "Columbus Blue Jackets": 2.35,
+          "Montreal Canadiens": 1.6289
+        },
+        "sportzino": {
+          "Columbus Blue Jackets": 2.25,
+          "MTL Canadiens": 1.5882
+        },
+        "starsports": {
+          "Columbus Blue Jackets": 2.37,
+          "Montreal Canadiens": 1.5714
+        },
+        "stoiximan": {
+          "Columbus Blue Jackets": 2.32,
+          "Montr\u00e9al Canadiens": 1.5988
+        },
+        "sts": {
+          "Columbus Blue Jackets": 2.3,
+          "Montreal Canadiens": 1.5988
+        },
+        "supabets": {
+          "Columbus Blue Jackets": 2.26,
+          "Montreal Canadiens": 1.5917
+        },
+        "superbet_pl": {
+          "Columbus Blue Jackets": 2.32,
+          "Montreal Canadiens": 1.5917
+        },
+        "superbet_ro": {
+          "Columbus Blue Jackets": 2.32,
+          "Montreal Canadiens": 1.5917
+        },
+        "supersport": {
+          "Columbus Blue Jackets": 2.25,
+          "Montreal Canadiens": 1.5988
+        },
+        "sxbet": {
+          "Columbus Blue Jackets": 2.5,
+          "Montreal Canadiens": 1.6452
+        },
+        "synot": {
+          "Columbus Blue Jackets": 2.29,
+          "Montreal Canadiens": 1.5988
+        },
+        "tab_au": {
+          "Columbus": 2.35,
+          "Montreal": 1.5988
+        },
+        "teapuesto": {
+          "Columbus Blue Jackets": 2.21,
+          "Montreal Canadiens": 1.5714
+        },
+        "thescorebet": {
+          "Columbus Blue Jackets": 2.45,
+          "Montreal Canadiens": 1.5882
+        },
+        "thrillzz": {
+          "Columbus Blue Jackets": 2.26,
+          "Montreal Canadiens": 1.5495
+        },
+        "tipico": {
+          "Columbus Blue Jackets": 2.25,
+          "Montreal Canadiens": 1.5495
+        },
+        "tipp3": {
+          "Columbus Blue Jackets": 2.3,
+          "Montreal Canadiens": 1.5988
+        },
+        "tippmix": {
+          "Columbus Blue Jackets": 2.16,
+          "Montreal Canadiens": 1.5405
+        },
+        "tonybet": {
+          "Columbus Blue Jackets": 2.35,
+          "Montreal Canadiens": 1.5988
+        },
+        "totalbet": {
+          "Columbus Blue Jackets": 2.21,
+          "Montreal Canadiens": 1.5714
+        },
+        "toto": {
+          "Columbus Blue Jackets": 2.35,
+          "Montreal Canadiens": 1.6289
+        },
+        "underdog_predict": {
+          "Columbus Blue Jackets": 2.4,
+          "Montreal Canadiens": 1.5988
+        },
+        "unibet": {
+          "Columbus Blue Jackets": 2.38,
+          "Montreal Canadiens": 1.6061
+        },
+        "veikkaus": {
+          "Columbus Blue Jackets": 2.34,
+          "Montreal Canadiens": 1.5988
+        },
+        "youwager": {
+          "Columbus Blue Jackets": 2.4,
+          "Montreal Canadiens": 1.625
+        }
+      }
+    },
+    {
+      "fixture_id": "1034234",
+      "sport": "NHL",
+      "match": "Tampa Bay Lightning vs St. Louis Blues (NHL)",
+      "start_time": "2026-12-23T00:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Tampa Bay Lightning": 1.4505,
+          "St. Louis Blues": 2.75
+        },
+        "ballybet": {
+          "Tampa Bay Lightning": 1.4255,
+          "St Louis Blues": 2.95
+        },
+        "bet105": {
+          "Tampa Bay Lightning": 1.4525,
+          "St. Louis Blues": 2.96
+        },
+        "bet99": {
+          "TB Lightning": 1.4348,
+          "STL Blues": 2.9
+        },
+        "bet9ja": {
+          "Tampa Bay Lightning": 1.4405,
+          "St. Louis Blues": 2.75
+        },
+        "betclic_pt": {
+          "Tampa Bay Lightning": 1.4202,
+          "St Louis Blues": 2.67
+        },
+        "betdex": {
+          "Tampa Bay Lightning": 1.4608,
+          "St. Louis Blues": 2.94
+        },
+        "betfair_ex": {
+          "Tampa Bay Lightning": 1.4695,
+          "St. Louis Blues": 3.05
+        },
+        "betika": {
+          "Tampa Bay": 1.4608,
+          "St Louis": 2.85
+        },
+        "betmgm": {
+          "Tampa Bay Lightning": 1.4255,
+          "St. Louis Blues": 2.95
+        },
+        "betonlineag": {
+          "Tampa Bay Lightning": 1.4444,
+          "St. Louis Blues": 2.95
+        },
+        "betparx": {
+          "Tampa Bay Lightning": 1.4255,
+          "St Louis Blues": 2.95
+        },
+        "betrivers": {
+          "Tampa Bay Lightning": 1.4255,
+          "St Louis Blues": 2.95
+        },
+        "betus": {
+          "Tampa Bay Lightning": 1.4444,
+          "St. Louis Blues": 2.9
+        },
+        "betway_za": {
+          "Tampa Bay Lightning": 1.4202,
+          "St. Louis Blues": 2.65
+        },
+        "bovada": {
+          "Tampa Bay Lightning": 1.4348,
+          "St. Louis Blues": 2.9
+        },
+        "coderemx": {
+          "TB Lightning": 1.4505,
+          "STL Blues": 2.8
+        },
+        "courtside": {
+          "Tampa Bay Lightning": 1.4184,
+          "St. Louis Blues": 3.05
+        },
+        "dafabet": {
+          "Tampa Bay Lightning": 1.4608,
+          "St. Louis Blues": 2.85
+        },
+        "danskespil": {
+          "Tampa Bay Lightning": 1.4202,
+          "St. Louis Blues": 2.9
+        },
+        "draftkings": {
+          "TB Lightning": 1.4082,
+          "STL Blues": 3.0
+        },
+        "efbet": {
+          "Tampa Bay Lightning": 1.4292,
+          "St Louis Blues": 2.85
+        },
+        "elabet": {
+          "TB Lightning": 1.4348,
+          "STL Blues": 2.9
+        },
+        "fanatics": {
+          "Tampa Bay Lightning": 1.4255,
+          "St. Louis Blues": 2.9
+        },
+        "fanduel": {
+          "Tampa Bay Lightning": 1.4255,
+          "St. Louis Blues": 2.9
+        },
+        "fliff": {
+          "TB Lightning": 1.4255,
+          "STL Blues": 2.85
+        },
+        "fortuna_cz": {
+          "Tampa Bay Lightning": 1.4505,
+          "St. Louis Blues": 2.8
+        },
+        "fortuna_pl": {
+          "Tampa Bay Lightning": 1.4292,
+          "St. Louis Blues": 2.73
+        },
+        "hardrock": {
+          "Tampa Bay Lightning": 1.4444,
+          "St. Louis Blues": 2.75
+        },
+        "heritage": {
+          "Tampa Bay Lightning": 1.4545,
+          "St. Louis Blues": 2.96
+        },
+        "jazzsports": {
+          "Tampa Bay Lightning": 1.4167,
+          "St. Louis Blues": 3.02
+        },
+        "jouezsport": {
+          "Tampa Bay Lightning": 1.3802,
+          "St. Louis Blues": 2.75
+        },
+        "kalshi": {
+          "Tampa Bay": 1.4695,
+          "St. Louis": 3.12
+        },
+        "lowvig": {
+          "Tampa Bay Lightning": 1.4444,
+          "St. Louis Blues": 2.95
+        },
+        "lvbet": {
+          "Tampa Bay Lightning": 1.4202,
+          "St Louis Blues": 2.85
+        },
+        "marcaapuestas": {
+          "TB Lightning": 1.4202,
+          "STL Blues": 2.9
+        },
+        "matchbook": {
+          "Tampa Bay Lightning": 1.4695,
+          "St Louis Blues": 3.05
+        },
+        "netbet_ro": {
+          "Tampa Bay Lightning": 1.4,
+          "St Louis Blues": 2.77
+        },
+        "norsktipping": {
+          "Tampa Bay Lightning": 1.4202,
+          "St. Louis Blues": 2.65
+        },
+        "novibet": {
+          "TB Lightning": 1.4098,
+          "STL Blues": 2.95
+        },
+        "novig": {
+          "Tampa Bay Lightning": 1.4695,
+          "St. Louis Blues": 3.08
+        },
+        "olybet": {
+          "Tampa Bay Lightning": 1.3597,
+          "St Louis Blues": 2.58
+        },
+        "opap_retail": {
+          "Tampa Bay Lightning": 1.4098,
+          "St. Louis Blues": 2.65
+        },
+        "paddypower": {
+          "Tampa Bay Lightning": 1.4348,
+          "St. Louis Blues": 2.9
+        },
+        "palmerbet": {
+          "Tampa Bay Lightning": 1.4202,
+          "St. Louis Blues": 2.89
+        },
+        "pamestoixima": {
+          "Tampa Bay Lightning": 1.4405,
+          "St. Louis Blues": 2.75
+        },
+        "pinnacle": {
+          "Tampa Bay Lightning": 1.4525,
+          "St. Louis Blues": 2.96
+        },
+        "placard": {
+          "Tampa Bay Lightning": 1.3597,
+          "St. Louis Blues": 2.65
+        },
+        "playup": {
+          "Tampa Bay Lightning": 1.4202,
+          "St Louis Blues": 2.85
+        },
+        "pmu": {
+          "Tampa Bay Lightning": 1.3205,
+          "St Louis Blues": 2.75
+        },
+        "polymarket": {
+          "Tampa Bay Lightning": 1.4695,
+          "St. Louis Blues": 3.03
+        },
+        "polymarket_us": {
+          "Lightning": 1.4695,
+          "Blues": 3.03
+        },
+        "prophetx": {
+          "Tampa Bay Lightning": 1.4651,
+          "St. Louis Blues": 3.05
+        },
+        "rebet": {
+          "Tampa Bay Lightning": 1.4464,
+          "St. Louis Blues": 2.79
+        },
+        "sazka": {
+          "Tampa Bay Lightning": 1.4405,
+          "St. Louis Blues": 2.8
+        },
+        "skybet": {
+          "Tampa Bay Lightning": 1.4,
+          "St. Louis Blues": 2.75
+        },
+        "smarkets": {
+          "Lightning": 1.4505,
+          "Blues": 3.1
+        },
+        "sportna": {
+          "Tampa Bay": 1.3401,
+          "St.Louis": 2.9
+        },
+        "sportybet_ng": {
+          "Tampa Bay Lightning": 1.4608,
+          "St. Louis Blues": 2.85
+        },
+        "sportzino": {
+          "TB Lightning": 1.4167,
+          "STL Blues": 2.7
+        },
+        "starsports": {
+          "Tampa Bay Lightning": 1.4,
+          "St Louis Blues": 2.87
+        },
+        "stoiximan": {
+          "Tampa Bay Lightning": 1.4,
+          "St. Louis Blues": 2.87
+        },
+        "sts": {
+          "Tampa Bay Lightning": 1.4505,
+          "St. Louis Blues": 2.75
+        },
+        "supabets": {
+          "Tampa Bay Lightning": 1.4292,
+          "St. Louis Blues": 2.71
+        },
+        "superbet_pl": {
+          "Tampa Bay Lightning": 1.4,
+          "St. Louis Blues": 2.87
+        },
+        "superbet_ro": {
+          "Tampa Bay Lightning": 1.4,
+          "St. Louis Blues": 2.87
+        },
+        "supersport": {
+          "Tampa Bay Lightning": 1.4202,
+          "St. Louis Blues": 2.7
+        },
+        "sxbet": {
+          "Tampa Bay Lightning": 1.4673,
+          "St. Louis Blues": 3.07
+        },
+        "synot": {
+          "Tampa Bay Lightning": 1.4405,
+          "St. Louis Blues": 2.75
+        },
+        "tab_au": {
+          "Tampa Bay": 1.4405,
+          "St Louis": 2.8
+        },
+        "teapuesto": {
+          "Tampa Bay Lightning": 1.4098,
+          "St. Louis Blues": 2.65
+        },
+        "thescorebet": {
+          "Tampa Bay Lightning": 1.4444,
+          "St. Louis Blues": 2.9
+        },
+        "thrillzz": {
+          "Tampa Bay Lightning": 1.3597,
+          "St. Louis Blues": 2.84
+        },
+        "tipico": {
+          "Tampa Bay Lightning": 1.4,
+          "St. Louis Blues": 2.7
+        },
+        "tipp3": {
+          "Tampa Bay Lightning": 1.4505,
+          "St. Louis Blues": 2.7
+        },
+        "tippmix": {
+          "Tampa Bay Lightning": 1.3906,
+          "St. Louis Blues": 2.56
+        },
+        "tonybet": {
+          "Tampa Bay Lightning": 1.4608,
+          "St. Louis Blues": 2.75
+        },
+        "totalbet": {
+          "Tampa Bay Lightning": 1.4098,
+          "St. Louis Blues": 2.63
+        },
+        "toto": {
+          "Tampa Bay Lightning": 1.4505,
+          "St. Louis Blues": 2.8
+        },
+        "underdog_predict": {
+          "Tampa Bay Lightning": 1.4386,
+          "St. Louis Blues": 2.89
+        },
+        "unibet": {
+          "Tampa Bay Lightning": 1.4255,
+          "St Louis Blues": 2.95
+        },
+        "veikkaus": {
+          "Tampa Bay Lightning": 1.4505,
+          "St. Louis Blues": 2.75
+        },
+        "winmasters": {
+          "Tampa Bay Lightning": 1.4098,
+          "St. Louis Blues": 2.9
+        },
+        "youwager": {
+          "Tampa Bay Lightning": 1.4444,
+          "St Louis Blues": 2.85
+        }
+      }
+    },
+    {
+      "fixture_id": "1034235",
+      "sport": "NHL",
+      "match": "Pittsburgh Penguins vs Buffalo Sabres (NHL)",
+      "start_time": "2026-12-23T00:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Pittsburgh Penguins": 1.9259,
+          "Buffalo Sabres": 1.8475
+        },
+        "ballybet": {
+          "Pittsburgh Penguins": 2.02,
+          "Buffalo Sabres": 1.8333
+        },
+        "bet105": {
+          "Pittsburgh Penguins": 2.05,
+          "Buffalo Sabres": 1.8621
+        },
+        "bet99": {
+          "PIT Penguins": 2.0,
+          "BUF Sabres": 1.8333
+        },
+        "bet9ja": {
+          "Pittsburgh Penguins": 1.9524,
+          "Buffalo Sabres": 1.8333
+        },
+        "betclic_pt": {
+          "Pittsburgh Penguins": 1.9091,
+          "Buffalo Sabres": 1.8
+        },
+        "betdex": {
+          "Pittsburgh Penguins": 2.06,
+          "Buffalo Sabres": 1.8621
+        },
+        "betfair_ex": {
+          "Pittsburgh Penguins": 2.08,
+          "Buffalo Sabres": 1.8772
+        },
+        "betika": {
+          "Pittsburgh": 1.9901,
+          "Buffalo Sabres": 1.8621
+        },
+        "betmgm": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8333
+        },
+        "betonlineag": {
+          "Pittsburgh Penguins": 2.03,
+          "Buffalo Sabres": 1.8547
+        },
+        "betparx": {
+          "Pittsburgh Penguins": 2.02,
+          "Buffalo Sabres": 1.8333
+        },
+        "betrivers": {
+          "Pittsburgh Penguins": 2.02,
+          "Buffalo Sabres": 1.8333
+        },
+        "betus": {
+          "Pittsburgh Penguins": 1.9524,
+          "Buffalo Sabres": 1.8696
+        },
+        "betway_za": {
+          "Pittsburgh Penguins": 1.9091,
+          "Buffalo Sabres": 1.8
+        },
+        "bovada": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8333
+        },
+        "coderemx": {
+          "PIT Penguins": 1.9524,
+          "BUF Sabres": 1.8475
+        },
+        "courtside": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8621
+        },
+        "dafabet": {
+          "Pittsburgh Penguins": 1.9901,
+          "Buffalo Sabres": 1.8621
+        },
+        "danskespil": {
+          "Pittsburgh Penguins": 1.9901,
+          "Buffalo Sabres": 1.8197
+        },
+        "draftkings": {
+          "PIT Penguins": 1.9804,
+          "BUF Sabres": 1.8475
+        },
+        "efbet": {
+          "Pittsburgh Penguins": 2.08,
+          "Buffalo Sabres": 1.8772
+        },
+        "elabet": {
+          "PIT Penguins": 2.0,
+          "BUF Sabres": 1.8333
+        },
+        "fanatics": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8333
+        },
+        "fanduel": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8333
+        },
+        "fliff": {
+          "PIT Penguins": 1.9524,
+          "BUF Sabres": 1.8696
+        },
+        "fortuna_cz": {
+          "Pittsburgh Penguins": 1.9709,
+          "Buffalo Sabres": 1.8403
+        },
+        "fortuna_pl": {
+          "Pittsburgh Penguins": 1.9259,
+          "Buffalo Sabres": 1.8197
+        },
+        "hardrock": {
+          "Pittsburgh Penguins": 1.9524,
+          "Buffalo Sabres": 1.8696
+        },
+        "heritage": {
+          "Pittsburgh Penguins": 2.02,
+          "Buffalo Sabres": 1.8929
+        },
+        "jazzsports": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8333
+        },
+        "jouezsport": {
+          "Pittsburgh Penguins": 1.9259,
+          "Buffalo Sabres": 1.7692
+        },
+        "kalshi": {
+          "Pittsburgh": 2.08,
+          "Buffalo Sabres": 1.885
+        },
+        "lowvig": {
+          "Pittsburgh Penguins": 2.03,
+          "Buffalo Sabres": 1.8547
+        },
+        "lvbet": {
+          "Pittsburgh Penguins": 1.9804,
+          "Buffalo Sabres": 1.8
+        },
+        "marcaapuestas": {
+          "PIT Penguins": 2.0,
+          "BUF Sabres": 1.8333
+        },
+        "matchbook": {
+          "Pittsburgh Penguins": 2.08,
+          "Buffalo Sabres": 1.8772
+        },
+        "netbet_ro": {
+          "Pittsburgh Penguins": 1.9434,
+          "Buffalo Sabres": 1.7812
+        },
+        "norsktipping": {
+          "Pittsburgh Penguins": 1.9174,
+          "Buffalo Sabres": 1.8
+        },
+        "novibet": {
+          "PIT Penguins": 1.9709,
+          "BUF Sabres": 1.8403
+        },
+        "novig": {
+          "Pittsburgh Penguins": 2.11,
+          "Buffalo Sabres": 1.885
+        },
+        "olybet": {
+          "Pittsburgh Penguins": 1.8696,
+          "Buffalo Sabres": 1.6993
+        },
+        "opap_retail": {
+          "Pittsburgh Penguins": 1.9009,
+          "Buffalo Sabres": 1.7812
+        },
+        "paddypower": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8333
+        },
+        "palmerbet": {
+          "Pittsburgh Penguins": 1.9901,
+          "Buffalo Sabres": 1.8197
+        },
+        "pamestoixima": {
+          "Pittsburgh Penguins": 1.9524,
+          "Buffalo Sabres": 1.8197
+        },
+        "pinnacle": {
+          "Pittsburgh Penguins": 2.05,
+          "Buffalo Sabres": 1.8621
+        },
+        "placard": {
+          "Pittsburgh Penguins": 1.8696,
+          "Buffalo Sabres": 1.7299
+        },
+        "playup": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8197
+        },
+        "pmu": {
+          "Pittsburgh Penguins": 1.8696,
+          "Buffalo Sabres": 1.6993
+        },
+        "polymarket": {
+          "Pittsburgh Penguins": 2.08,
+          "Buffalo Sabres": 1.885
+        },
+        "polymarket_us": {
+          "Penguins": 2.08,
+          "Sabres": 1.885
+        },
+        "prophetx": {
+          "Pittsburgh Penguins": 2.12,
+          "Buffalo Sabres": 1.8772
+        },
+        "rebet": {
+          "Pittsburgh Penguins": 1.9709,
+          "Buffalo Sabres": 1.8475
+        },
+        "sazka": {
+          "Pittsburgh Penguins": 1.9804,
+          "Buffalo Sabres": 1.8333
+        },
+        "skybet": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.7246
+        },
+        "smarkets": {
+          "Penguins": 2.06,
+          "Sabres": 1.8621
+        },
+        "sportium": {
+          "PIT Penguins": 1.9259,
+          "Buffalo Sabres": 1.8
+        },
+        "sportna": {
+          "Pittsburgh": 1.8621,
+          "Buffalo Sabres": 1.813
+        },
+        "sportybet_ng": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8621
+        },
+        "sportzino": {
+          "PIT Penguins": 1.9524,
+          "BUF Sabres": 1.7692
+        },
+        "starsports": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8
+        },
+        "stoiximan": {
+          "Pittsburgh Penguins": 1.9259,
+          "Buffalo Sabres": 1.8333
+        },
+        "sts": {
+          "Pittsburgh Penguins": 1.9524,
+          "Buffalo Sabres": 1.8475
+        },
+        "supabets": {
+          "Pittsburgh Penguins": 1.9259,
+          "Buffalo Sabres": 1.813
+        },
+        "superbet_pl": {
+          "Pittsburgh Penguins": 1.9709,
+          "Buffalo Sabres": 1.8197
+        },
+        "superbet_ro": {
+          "Pittsburgh Penguins": 1.9709,
+          "Buffalo Sabres": 1.8197
+        },
+        "supersport": {
+          "Pittsburgh Penguins": 1.9009,
+          "Buffalo Sabres": 1.8
+        },
+        "sxbet": {
+          "Pittsburgh Penguins": 2.1,
+          "Buffalo Sabres": 1.885
+        },
+        "synot": {
+          "Pittsburgh Penguins": 1.9524,
+          "Buffalo Sabres": 1.8333
+        },
+        "teapuesto": {
+          "Pittsburgh Penguins": 1.8929,
+          "Buffalo Sabres": 1.7812
+        },
+        "thescorebet": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8333
+        },
+        "thrillzz": {
+          "Pittsburgh Penguins": 1.9009,
+          "Buffalo Sabres": 1.7812
+        },
+        "tipico": {
+          "Pittsburgh Penguins": 1.9259,
+          "Buffalo Sabres": 1.7519
+        },
+        "tipp3": {
+          "Pittsburgh Penguins": 1.9524,
+          "Buffalo Sabres": 1.8475
+        },
+        "tippmix": {
+          "Pittsburgh Penguins": 1.8621,
+          "Buffalo Sabres": 1.7519
+        },
+        "tonybet": {
+          "Pittsburgh Penguins": 1.9804,
+          "Buffalo Sabres": 1.8333
+        },
+        "totalbet": {
+          "Pittsburgh Penguins": 1.8929,
+          "Buffalo Sabres": 1.7812
+        },
+        "toto": {
+          "Pittsburgh Penguins": 2.0,
+          "Buffalo Sabres": 1.8333
+        },
+        "underdog_predict": {
+          "Pittsburgh Penguins": 2.01,
+          "Buffalo Sabres": 1.8264
+        },
+        "unibet": {
+          "Pittsburgh Penguins": 2.02,
+          "Buffalo Sabres": 1.8333
+        },
+        "veikkaus": {
+          "Pittsburgh Penguins": 1.8475,
+          "Buffalo Sabres": 1.9524
+        },
+        "winmasters": {
+          "Pittsburgh Penguins": 1.9804,
+          "Buffalo Sabres": 1.8197
+        },
+        "youwager": {
+          "Pittsburgh Penguins": 1.9524,
+          "Buffalo Sabres": 1.8696
+        }
+      }
+    },
+    {
+      "fixture_id": "1034229",
+      "sport": "NHL",
+      "match": "Nashville Predators vs Winnipeg Jets (NHL)",
+      "start_time": "2026-12-23T01:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Nashville Predators": 1.6211,
+          "Winnipeg Jets": 2.3
+        },
+        "ballybet": {
+          "Nashville Predators": 1.6667,
+          "Winnipeg Jets": 2.25
+        },
+        "bet105": {
+          "Nashville Predators": 1.6452,
+          "Winnipeg Jets": 2.4
+        },
+        "bet99": {
+          "NSH Predators": 1.6452,
+          "Winnipeg Jets": 2.3
+        },
+        "bet9ja": {
+          "Nashville Predators": 1.6289,
+          "Winnipeg Jets": 2.25
+        },
+        "betclic_pt": {
+          "Nashville Predators": 1.5988,
+          "Winnipeg Jets": 2.19
+        },
+        "betdex": {
+          "Nashville Predators": 1.6494,
+          "Winnipeg Jets": 2.4
+        },
+        "betfair_ex": {
+          "Nashville Predators": 1.6579,
+          "Winnipeg Jets": 2.46
+        },
+        "betika": {
+          "Nashville": 1.6579,
+          "Winnipeg": 2.29
+        },
+        "betmgm": {
+          "Nashville Predators": 1.625,
+          "Winnipeg Jets": 2.35
+        },
+        "betonlineag": {
+          "Nashville Predators": 1.6452,
+          "Winnipeg Jets": 2.36
+        },
+        "betparx": {
+          "Nashville Predators": 1.6667,
+          "Winnipeg Jets": 2.25
+        },
+        "betrivers": {
+          "Nashville Predators": 1.6667,
+          "Winnipeg Jets": 2.25
+        },
+        "betus": {
+          "Nashville Predators": 1.6452,
+          "Winnipeg Jets": 2.34
+        },
+        "betway_za": {
+          "Nashville Predators": 1.5988,
+          "Winnipeg Jets": 2.19
+        },
+        "bovada": {
+          "Nashville Predators": 1.625,
+          "Winnipeg Jets": 2.35
+        },
+        "coderemx": {
+          "Nashville Predators": 1.6494,
+          "WIN Jets": 2.25
+        },
+        "courtside": {
+          "Nashville Predators": 1.6289,
+          "Winnipeg Jets": 2.39
+        },
+        "dafabet": {
+          "Nashville Predators": 1.6579,
+          "Winnipeg Jets": 2.29
+        },
+        "danskespil": {
+          "Nashville Predators": 1.6494,
+          "Winnipeg Jets": 2.26
+        },
+        "draftkings": {
+          "NSH Predators": 1.6173,
+          "WPG Jets": 2.36
+        },
+        "efbet": {
+          "Nashville Predators": 1.6289,
+          "Winnipeg Jets": 2.33
+        },
+        "elabet": {
+          "NSH Predators": 1.6452,
+          "Winnipeg Jets": 2.3
+        },
+        "fanatics": {
+          "Nashville Predators": 1.6061,
+          "Winnipeg Jets": 2.35
+        },
+        "fanduel": {
+          "Nashville Predators": 1.6173,
+          "Winnipeg Jets": 2.34
+        },
+        "fliff": {
+          "NSH Predators": 1.625,
+          "WPG Jets": 2.3
+        },
+        "fortuna_cz": {
+          "Nashville Predators": 1.641,
+          "Winnipeg Jets": 2.27
+        },
+        "fortuna_pl": {
+          "Nashville Predators": 1.6211,
+          "Winnipeg Jets": 2.22
+        },
+        "hardrock": {
+          "Nashville Predators": 1.6667,
+          "Winnipeg Jets": 2.3
+        },
+        "heritage": {
+          "Nashville Predators": 1.6757,
+          "Winnipeg Jets": 2.34
+        },
+        "jazzsports": {
+          "Nashville Predators": 1.625,
+          "Winnipeg Jets": 2.38
+        },
+        "jouezsport": {
+          "Nashville Predators": 1.5917,
+          "Winnipeg Jets": 2.15
+        },
+        "kalshi": {
+          "Nashville": 1.6667,
+          "Winnipeg": 2.44
+        },
+        "lowvig": {
+          "Nashville Predators": 1.6452,
+          "Winnipeg Jets": 2.36
+        },
+        "lvbet": {
+          "Nashville Predators": 1.5988,
+          "Winnipeg Jets": 2.3
+        },
+        "marcaapuestas": {
+          "NSH Predators": 1.6135,
+          "WPG Jets": 2.35
+        },
+        "matchbook": {
+          "Nashville Predators": 1.6579,
+          "Winnipeg Jets": 2.46
+        },
+        "netbet_ro": {
+          "Nashville Predators": 1.5917,
+          "Winnipeg Jets": 2.24
+        },
+        "norsktipping": {
+          "Nashville Predators": 1.5988,
+          "Winnipeg Jets": 2.2
+        },
+        "novibet": {
+          "Nashville Predators": 1.5988,
+          "WIN Jets": 2.35
+        },
+        "novig": {
+          "Nashville Predators": 1.6667,
+          "Winnipeg Jets": 2.47
+        },
+        "olybet": {
+          "Nashville Predators": 1.5405,
+          "Winnipeg Jets": 2.11
+        },
+        "opap_retail": {
+          "Nashville Predators": 1.5988,
+          "Winnipeg Jets": 2.17
+        },
+        "paddypower": {
+          "Nashville Predators": 1.6135,
+          "Winnipeg Jets": 2.35
+        },
+        "palmerbet": {
+          "Nashville Predators": 1.6098,
+          "Winnipeg Jets": 2.32
+        },
+        "pamestoixima": {
+          "Nashville Predators": 1.6211,
+          "Winnipeg Jets": 2.25
+        },
+        "pinnacle": {
+          "Nashville Predators": 1.6452,
+          "Winnipeg Jets": 2.4
+        },
+        "placard": {
+          "Nashville Predators": 1.5495,
+          "Winnipeg Jets": 2.15
+        },
+        "playup": {
+          "Nashville Predators": 1.6289,
+          "Winnipeg Jets": 2.3
+        },
+        "pmu": {
+          "Nashville Predators": 1.5495,
+          "Winnipeg Jets": 2.1
+        },
+        "polymarket": {
+          "Nashville Predators": 1.6667,
+          "Winnipeg Jets": 2.44
+        },
+        "polymarket_us": {
+          "Predators": 1.6667,
+          "Jets": 2.44
+        },
+        "prophetx": {
+          "Nashville Predators": 1.6667,
+          "Winnipeg Jets": 2.46
+        },
+        "rebet": {
+          "Nashville Predators": 1.6452,
+          "Winnipeg Jets": 2.27
+        },
+        "sazka": {
+          "Nashville Predators": 1.6494,
+          "Winnipeg Jets": 2.25
+        },
+        "skybet": {
+          "Nashville Predators": 1.6135,
+          "Winnipeg Jets": 2.2
+        },
+        "smarkets": {
+          "Predators": 1.6494,
+          "Jets": 2.42
+        },
+        "sportium": {
+          "NSH Predators": 1.6211,
+          "WPG Jets": 2.2
+        },
+        "sportna": {
+          "Nashville": 1.641,
+          "Winnipeg Jets": 2.08
+        },
+        "sportybet_ng": {
+          "Nashville Predators": 1.6494,
+          "Winnipeg Jets": 2.3
+        },
+        "sportzino": {
+          "NSH Predators": 1.5882,
+          "Winnipeg Jets": 2.25
+        },
+        "starsports": {
+          "Nashville Predators": 1.6098,
+          "Winnipeg Jets": 2.25
+        },
+        "stoiximan": {
+          "Nashville Predators": 1.5988,
+          "Winnipeg Jets": 2.3
+        },
+        "sts": {
+          "Nashville Predators": 1.6211,
+          "Winnipeg Jets": 2.25
+        },
+        "supabets": {
+          "Nashville Predators": 1.6211,
+          "Winnipeg Jets": 2.21
+        },
+        "superbet_pl": {
+          "Nashville Predators": 1.6211,
+          "Winnipeg Jets": 2.27
+        },
+        "superbet_ro": {
+          "Nashville Predators": 1.6211,
+          "Winnipeg Jets": 2.27
+        },
+        "supersport": {
+          "Nashville Predators": 1.5988,
+          "Winnipeg Jets": 2.2
+        },
+        "sxbet": {
+          "Nashville Predators": 1.6579,
+          "Winnipeg Jets": 2.46
+        },
+        "synot": {
+          "Nashville Predators": 1.6289,
+          "Winnipeg Jets": 2.24
+        },
+        "tab_au": {
+          "Nashville": 1.6211,
+          "Winnipeg": 2.3
+        },
+        "teapuesto": {
+          "Nashville Predators": 1.5917,
+          "Winnipeg Jets": 2.16
+        },
+        "thescorebet": {
+          "Nashville Predators": 1.6452,
+          "Winnipeg Jets": 2.35
+        },
+        "thrillzz": {
+          "Nashville Predators": 1.5587,
+          "Winnipeg Jets": 2.22
+        },
+        "tipico": {
+          "Nashville Predators": 1.5714,
+          "Winnipeg Jets": 2.25
+        },
+        "tipp3": {
+          "Nashville Predators": 1.6494,
+          "Winnipeg Jets": 2.2
+        },
+        "tippmix": {
+          "Nashville Predators": 1.5714,
+          "Winnipeg Jets": 2.12
+        },
+        "tonybet": {
+          "Nashville Predators": 1.641,
+          "Winnipeg Jets": 2.27
+        },
+        "totalbet": {
+          "Nashville Predators": 1.5917,
+          "Winnipeg Jets": 2.16
+        },
+        "toto": {
+          "Nashville Predators": 1.6711,
+          "Winnipeg Jets": 2.3
+        },
+        "underdog_predict": {
+          "Nashville Predators": 1.6173,
+          "Winnipeg Jets": 2.34
+        },
+        "unibet": {
+          "Nashville Predators": 1.6667,
+          "Winnipeg Jets": 2.25
+        },
+        "veikkaus": {
+          "Nashville Predators": 1.6711,
+          "Winnipeg Jets": 2.22
+        },
+        "winmasters": {
+          "Nashville Predators": 1.5988,
+          "Winnipeg Jets": 2.3
+        },
+        "youwager": {
+          "Nashville Predators": 1.6452,
+          "Winnipeg Jets": 2.35
+        }
+      }
+    },
+    {
+      "fixture_id": "1034241",
+      "sport": "NHL",
+      "match": "Minnesota Wild vs Los Angeles Kings (NHL)",
+      "start_time": "2026-12-23T01:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Minnesota Wild": 1.5208,
+          "Los Angeles Kings": 2.5
+        },
+        "ballybet": {
+          "Minnesota Wild": 1.5128,
+          "Los Angeles Kings": 2.63
+        },
+        "bet105": {
+          "Minnesota Wild": 1.5291,
+          "Los Angeles Kings": 2.69
+        },
+        "bet99": {
+          "MIN Wild": 1.5405,
+          "LA Kings": 2.55
+        },
+        "bet9ja": {
+          "Minnesota Wild": 1.5291,
+          "Los Angeles Kings": 2.45
+        },
+        "betclic_pt": {
+          "Minnesota Wild": 1.5102,
+          "Los Angeles Kings": 2.4
+        },
+        "betdex": {
+          "Minnesota Wild": 1.5291,
+          "Los Angeles Kings": 2.7
+        },
+        "betfair_ex": {
+          "Minnesota Wild": 1.5587,
+          "Los Angeles Kings": 2.7
+        },
+        "betika": {
+          "Minnesota": 1.5495,
+          "Los Angeles Kings": 2.55
+        },
+        "betmgm": {
+          "Minnesota Wild": 1.5263,
+          "Los Angeles Kings": 2.55
+        },
+        "betonlineag": {
+          "Minnesota Wild": 1.5208,
+          "Los Angeles Kings": 2.68
+        },
+        "betparx": {
+          "Minnesota Wild": 1.5128,
+          "Los Angeles Kings": 2.63
+        },
+        "betrivers": {
+          "Minnesota Wild": 1.5128,
+          "Los Angeles Kings": 2.63
+        },
+        "betus": {
+          "Minnesota Wild": 1.5263,
+          "Los Angeles Kings": 2.63
+        },
+        "betway_za": {
+          "Minnesota Wild": 1.5102,
+          "Los Angeles Kings": 2.4
+        },
+        "bovada": {
+          "Minnesota Wild": 1.5128,
+          "Los Angeles Kings": 2.65
+        },
+        "coderemx": {
+          "MIN Wild": 1.5291,
+          "LA Kings": 2.5
+        },
+        "courtside": {
+          "Minnesota Wild": 1.5319,
+          "Los Angeles Kings": 2.63
+        },
+        "dafabet": {
+          "Minnesota Wild": 1.5495,
+          "Los Angeles Kings": 2.55
+        },
+        "danskespil": {
+          "Minnesota Wild": 1.5102,
+          "Los Angeles Kings": 2.6
+        },
+        "draftkings": {
+          "MIN Wild": 1.5208,
+          "LA Kings": 2.6
+        },
+        "efbet": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.6
+        },
+        "elabet": {
+          "MIN Wild": 1.5405,
+          "LA Kings": 2.55
+        },
+        "fanatics": {
+          "Minnesota Wild": 1.5128,
+          "Los Angeles Kings": 2.6
+        },
+        "fanduel": {
+          "Minnesota Wild": 1.5102,
+          "Los Angeles Kings": 2.62
+        },
+        "fliff": {
+          "MIN Wild": 1.5,
+          "LA Kings": 2.6
+        },
+        "fortuna_cz": {
+          "Minnesota Wild": 1.5405,
+          "Los Angeles Kings": 2.5
+        },
+        "fortuna_pl": {
+          "Minnesota Wild": 1.5208,
+          "Los Angeles Kings": 2.45
+        },
+        "hardrock": {
+          "Minnesota Wild": 1.5556,
+          "Los Angeles Kings": 2.5
+        },
+        "heritage": {
+          "Minnesota Wild": 1.5435,
+          "Los Angeles Kings": 2.66
+        },
+        "jazzsports": {
+          "Minnesota Wild": 1.5263,
+          "Los Angeles Kings": 2.62
+        },
+        "jouezsport": {
+          "Minnesota Wild": 1.4695,
+          "Los Angeles Kings": 2.45
+        },
+        "kalshi": {
+          "Minnesota": 1.5618,
+          "Los Angeles Kings": 2.7
+        },
+        "lowvig": {
+          "Minnesota Wild": 1.5208,
+          "Los Angeles Kings": 2.68
+        },
+        "lvbet": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.6
+        },
+        "marcaapuestas": {
+          "MIN Wild": 1.5,
+          "LA Kings": 2.65
+        },
+        "matchbook": {
+          "Minnesota Wild": 1.5587,
+          "Los Angeles Kings": 2.7
+        },
+        "netbet_ro": {
+          "Minnesota Wild": 1.4505,
+          "Los Angeles Kings": 2.5
+        },
+        "norsktipping": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.4
+        },
+        "novibet": {
+          "MIN Wild": 1.5,
+          "LA Kings": 2.6
+        },
+        "novig": {
+          "Minnesota Wild": 1.5882,
+          "Los Angeles Kings": 2.67
+        },
+        "olybet": {
+          "Minnesota Wild": 1.4202,
+          "Los Angeles Kings": 2.35
+        },
+        "opap_retail": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.37
+        },
+        "paddypower": {
+          "Minnesota Wild": 1.5128,
+          "Los Angeles Kings": 2.65
+        },
+        "palmerbet": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.61
+        },
+        "pamestoixima": {
+          "Minnesota Wild": 1.5208,
+          "Los Angeles Kings": 2.47
+        },
+        "pinnacle": {
+          "Minnesota Wild": 1.5291,
+          "Los Angeles Kings": 2.69
+        },
+        "placard": {
+          "Minnesota Wild": 1.4405,
+          "Los Angeles Kings": 2.4
+        },
+        "playup": {
+          "Minnesota Wild": 1.5208,
+          "Los Angeles Kings": 2.55
+        },
+        "pmu": {
+          "Minnesota Wild": 1.4,
+          "Los Angeles Kings": 2.43
+        },
+        "polymarket": {
+          "Minnesota Wild": 1.5618,
+          "Los Angeles Kings": 2.7
+        },
+        "polymarket_us": {
+          "Wild": 1.5618,
+          "Kings": 2.7
+        },
+        "prophetx": {
+          "Minnesota Wild": 1.5814,
+          "Los Angeles Kings": 2.7
+        },
+        "rebet": {
+          "Minnesota Wild": 1.5405,
+          "Los Angeles Kings": 2.5
+        },
+        "sazka": {
+          "Minnesota Wild": 1.5405,
+          "Los Angeles Kings": 2.5
+        },
+        "skybet": {
+          "Minnesota Wild": 1.4444,
+          "Los Angeles Kings": 2.62
+        },
+        "smarkets": {
+          "Wild": 1.5405,
+          "Kings": 2.68
+        },
+        "sportium": {
+          "MIN Wild": 1.5291,
+          "LA Kings": 2.45
+        },
+        "sportna": {
+          "Minnesota": 1.5,
+          "LA Kings": 2.35
+        },
+        "sportybet_ng": {
+          "Minnesota Wild": 1.5495,
+          "Los Angeles Kings": 2.55
+        },
+        "sportzino": {
+          "MIN Wild": 1.5,
+          "LA Kings": 2.45
+        },
+        "starsports": {
+          "Minnesota Wild": 1.5291,
+          "Los Angeles Kings": 2.5
+        },
+        "stoiximan": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.55
+        },
+        "sts": {
+          "Minnesota Wild": 1.5208,
+          "Los Angeles Kings": 2.45
+        },
+        "supabets": {
+          "Minnesota Wild": 1.5208,
+          "Los Angeles Kings": 2.43
+        },
+        "superbet_pl": {
+          "Minnesota Wild": 1.4808,
+          "Los Angeles Kings": 2.57
+        },
+        "superbet_ro": {
+          "Minnesota Wild": 1.4808,
+          "Los Angeles Kings": 2.57
+        },
+        "supersport": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.45
+        },
+        "sxbet": {
+          "Minnesota Wild": 1.578,
+          "Los Angeles Kings": 2.69
+        },
+        "synot": {
+          "Minnesota Wild": 1.5291,
+          "Los Angeles Kings": 2.47
+        },
+        "teapuesto": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.37
+        },
+        "thescorebet": {
+          "Minnesota Wild": 1.5128,
+          "Los Angeles Kings": 2.65
+        },
+        "thrillzz": {
+          "Minnesota Wild": 1.4405,
+          "Los Angeles Kings": 2.47
+        },
+        "tipico": {
+          "Minnesota Wild": 1.4505,
+          "Los Angeles Kings": 2.5
+        },
+        "tipp3": {
+          "Minnesota Wild": 1.5495,
+          "Los Angeles Kings": 2.45
+        },
+        "tippmix": {
+          "Minnesota Wild": 1.4695,
+          "Los Angeles Kings": 2.32
+        },
+        "tonybet": {
+          "Minnesota Wild": 1.5291,
+          "Los Angeles Kings": 2.5
+        },
+        "totalbet": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.37
+        },
+        "toto": {
+          "Minnesota Wild": 1.5587,
+          "Los Angeles Kings": 2.5
+        },
+        "underdog_predict": {
+          "Minnesota Wild": 1.5181,
+          "Los Angeles Kings": 2.59
+        },
+        "unibet": {
+          "Minnesota Wild": 1.5128,
+          "Los Angeles Kings": 2.63
+        },
+        "veikkaus": {
+          "Minnesota Wild": 1.5495,
+          "Los Angeles Kings": 2.45
+        },
+        "winmasters": {
+          "Minnesota Wild": 1.5,
+          "Los Angeles Kings": 2.6
+        },
+        "youwager": {
+          "Minnesota Wild": 1.5263,
+          "Los Angeles Kings": 2.65
+        }
+      }
+    },
+    {
+      "fixture_id": "1034242",
+      "sport": "NHL",
+      "match": "Dallas Stars vs Calgary Flames (NHL)",
+      "start_time": "2026-12-23T01:00:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.85
+        },
+        "ballybet": {
+          "Dallas Stars": 1.4255,
+          "Calgary Flames": 2.95
+        },
+        "bet105": {
+          "Dallas Stars": 1.4386,
+          "Calgary Flames": 3.02
+        },
+        "bet99": {
+          "DAL Stars": 1.4348,
+          "Calgary Flames": 2.9
+        },
+        "bet9ja": {
+          "Dallas Stars": 1.4292,
+          "Calgary Flames": 2.75
+        },
+        "betclic_pt": {
+          "Dallas Stars": 1.4098,
+          "Calgary Flames": 2.69
+        },
+        "betdex": {
+          "Dallas Stars": 1.4505,
+          "Calgary Flames": 3.05
+        },
+        "betfair_ex": {
+          "Dallas Stars": 1.4695,
+          "Calgary Flames": 3.05
+        },
+        "betika": {
+          "Dallas": 1.4505,
+          "Calgary": 2.85
+        },
+        "betmgm": {
+          "Dallas Stars": 1.4255,
+          "Calgary Flames": 2.9
+        },
+        "betonlineag": {
+          "Dallas Stars": 1.4329,
+          "Calgary Flames": 3.01
+        },
+        "betparx": {
+          "Dallas Stars": 1.4255,
+          "Calgary Flames": 2.95
+        },
+        "betrivers": {
+          "Dallas Stars": 1.4255,
+          "Calgary Flames": 2.95
+        },
+        "betus": {
+          "Dallas Stars": 1.4348,
+          "Calgary Flames": 2.95
+        },
+        "betway_za": {
+          "Dallas Stars": 1.4098,
+          "Calgary Flames": 2.7
+        },
+        "bovada": {
+          "Dallas Stars": 1.4255,
+          "Calgary Flames": 2.95
+        },
+        "coderemx": {
+          "DAL Stars": 1.4292,
+          "Calgary Flames": 2.8
+        },
+        "courtside": {
+          "Dallas Stars": 1.4184,
+          "Calgary Flames": 3.05
+        },
+        "dafabet": {
+          "Dallas Stars": 1.4505,
+          "Calgary Flames": 2.85
+        },
+        "danskespil": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.9
+        },
+        "draftkings": {
+          "DAL Stars": 1.4082,
+          "CGY Flames": 3.0
+        },
+        "efbet": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.9
+        },
+        "elabet": {
+          "DAL Stars": 1.4348,
+          "Calgary Flames": 2.9
+        },
+        "fanatics": {
+          "Dallas Stars": 1.4255,
+          "Calgary Flames": 2.9
+        },
+        "fanduel": {
+          "Dallas Stars": 1.4255,
+          "Calgary Flames": 2.9
+        },
+        "fliff": {
+          "DAL Stars": 1.4167,
+          "CGY Flames": 2.95
+        },
+        "fortuna_cz": {
+          "Dallas Stars": 1.4405,
+          "Calgary Flames": 2.8
+        },
+        "fortuna_pl": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.74
+        },
+        "hardrock": {
+          "Dallas Stars": 1.4348,
+          "Calgary Flames": 2.8
+        },
+        "heritage": {
+          "Dallas Stars": 1.4505,
+          "Calgary Flames": 2.98
+        },
+        "jazzsports": {
+          "Dallas Stars": 1.4167,
+          "Calgary Flames": 3.0
+        },
+        "jouezsport": {
+          "Dallas Stars": 1.3802,
+          "Calgary Flames": 2.75
+        },
+        "kalshi": {
+          "Dallas": 1.4695,
+          "Calgary": 3.03
+        },
+        "lowvig": {
+          "Dallas Stars": 1.4329,
+          "Calgary Flames": 3.01
+        },
+        "lvbet": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.9
+        },
+        "marcaapuestas": {
+          "DAL Stars": 1.4202,
+          "CGY Flames": 2.95
+        },
+        "matchbook": {
+          "Dallas Stars": 1.4695,
+          "Calgary Flames": 3.1
+        },
+        "netbet_ro": {
+          "Dallas Stars": 1.3906,
+          "Calgary Flames": 2.8
+        },
+        "norsktipping": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.7
+        },
+        "novibet": {
+          "DAL Stars": 1.4098,
+          "Calgary Flames": 2.95
+        },
+        "novig": {
+          "Dallas Stars": 1.4808,
+          "Calgary Flames": 3.03
+        },
+        "olybet": {
+          "Dallas Stars": 1.3497,
+          "Calgary Flames": 2.62
+        },
+        "opap_retail": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.67
+        },
+        "paddypower": {
+          "Dallas Stars": 1.4348,
+          "Calgary Flames": 2.9
+        },
+        "palmerbet": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.9
+        },
+        "pamestoixima": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.77
+        },
+        "pinnacle": {
+          "Dallas Stars": 1.4386,
+          "Calgary Flames": 3.02
+        },
+        "placard": {
+          "Dallas Stars": 1.3497,
+          "Calgary Flames": 2.7
+        },
+        "playup": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.9
+        },
+        "pmu": {
+          "Dallas Stars": 1.3205,
+          "Calgary Flames": 2.7
+        },
+        "polymarket": {
+          "Dallas Stars": 1.4695,
+          "Calgary Flames": 3.03
+        },
+        "polymarket_us": {
+          "Stars": 1.4695,
+          "Flames": 3.03
+        },
+        "prophetx": {
+          "Dallas Stars": 1.4651,
+          "Calgary Flames": 3.1
+        },
+        "rebet": {
+          "Dallas Stars": 1.4386,
+          "Calgary Flames": 2.81
+        },
+        "sazka": {
+          "Dallas Stars": 1.4405,
+          "Calgary Flames": 2.8
+        },
+        "skybet": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.75
+        },
+        "smarkets": {
+          "Stars": 1.4505,
+          "Flames": 3.0
+        },
+        "sportium": {
+          "DAL Stars": 1.4202,
+          "CGY Flames": 2.75
+        },
+        "sportna": {
+          "Dallas": 1.3704,
+          "Calgary": 2.8
+        },
+        "sportybet_ng": {
+          "Dallas Stars": 1.4505,
+          "Calgary Flames": 2.85
+        },
+        "sportzino": {
+          "DAL Stars": 1.4,
+          "Calgary Flames": 2.75
+        },
+        "starsports": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.87
+        },
+        "stoiximan": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.85
+        },
+        "sts": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.75
+        },
+        "supabets": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.73
+        },
+        "superbet_pl": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.87
+        },
+        "superbet_ro": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.87
+        },
+        "supersport": {
+          "Dallas Stars": 1.4202,
+          "Calgary Flames": 2.75
+        },
+        "sxbet": {
+          "Dallas Stars": 1.4739,
+          "Calgary Flames": 3.08
+        },
+        "synot": {
+          "Dallas Stars": 1.4292,
+          "Calgary Flames": 2.77
+        },
+        "tab_au": {
+          "Dallas": 1.4405,
+          "Calgary": 2.8
+        },
+        "teapuesto": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.65
+        },
+        "thescorebet": {
+          "Dallas Stars": 1.4444,
+          "Calgary Flames": 2.9
+        },
+        "thrillzz": {
+          "Dallas Stars": 1.3497,
+          "Calgary Flames": 2.86
+        },
+        "tipico": {
+          "Dallas Stars": 1.3704,
+          "Calgary Flames": 2.8
+        },
+        "tipp3": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.85
+        },
+        "tippmix": {
+          "Dallas Stars": 1.3802,
+          "Calgary Flames": 2.58
+        },
+        "tonybet": {
+          "Dallas Stars": 1.4292,
+          "Calgary Flames": 2.85
+        },
+        "totalbet": {
+          "Dallas Stars": 1.4,
+          "Calgary Flames": 2.66
+        },
+        "toto": {
+          "Dallas Stars": 1.4405,
+          "Calgary Flames": 2.85
+        },
+        "underdog_predict": {
+          "Dallas Stars": 1.4386,
+          "Calgary Flames": 2.89
+        },
+        "unibet": {
+          "Dallas Stars": 1.4255,
+          "Calgary Flames": 2.95
+        },
+        "veikkaus": {
+          "Dallas Stars": 1.4405,
+          "Calgary Flames": 2.81
+        },
+        "winmasters": {
+          "Dallas Stars": 1.4098,
+          "Calgary Flames": 2.9
+        },
+        "youwager": {
+          "Dallas Stars": 1.4348,
+          "Calgary Flames": 2.9
+        }
+      }
+    },
+    {
+      "fixture_id": "1035247",
+      "sport": "NHL",
+      "match": "Anaheim Ducks vs Vegas Golden Knights (NHL)",
+      "start_time": "2026-12-23T02:30:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Anaheim Ducks": 1.9259,
+          "Vegas Golden Knights": 1.8475
+        },
+        "ballybet": {
+          "Anaheim Ducks": 2.02,
+          "Vegas Golden Knights": 1.8333
+        },
+        "bet105": {
+          "Anaheim Ducks": 1.9804,
+          "Vegas Golden Knights": 1.9259
+        },
+        "bet99": {
+          "ANA Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8696
+        },
+        "bet9ja": {
+          "Anaheim Ducks": 1.9259,
+          "Vegas Golden Knights": 1.8403
+        },
+        "betclic_pt": {
+          "Anaheim Ducks": 1.8929,
+          "Vegas Golden Knights": 1.813
+        },
+        "betdex": {
+          "Anaheim Ducks": 2.06,
+          "Vegas Golden Knights": 1.9259
+        },
+        "betfair_ex": {
+          "Anaheim Ducks": 2.06,
+          "Vegas Golden Knights": 1.9174
+        },
+        "betika": {
+          "Anaheim": 1.9709,
+          "Vegas Golden Knights": 1.8772
+        },
+        "betmgm": {
+          "Anaheim Ducks": 1.9804,
+          "Vegas Golden Knights": 1.8475
+        },
+        "betonlineag": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.8772
+        },
+        "betparx": {
+          "Anaheim Ducks": 2.02,
+          "Vegas Golden Knights": 1.8333
+        },
+        "betrivers": {
+          "Anaheim Ducks": 2.02,
+          "Vegas Golden Knights": 1.8333
+        },
+        "betus": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8696
+        },
+        "betway_za": {
+          "Anaheim Ducks": 1.8929,
+          "Vegas Golden Knights": 1.813
+        },
+        "bovada": {
+          "Anaheim Ducks": 1.9259,
+          "Vegas Golden Knights": 1.8929
+        },
+        "coderemx": {
+          "ANA Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8475
+        },
+        "courtside": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.8621
+        },
+        "dafabet": {
+          "Anaheim Ducks": 1.9709,
+          "Vegas Golden Knights": 1.8772
+        },
+        "danskespil": {
+          "Anaheim Ducks": 1.9615,
+          "Vegas Golden Knights": 1.8197
+        },
+        "draftkings": {
+          "ANA Ducks": 1.9804,
+          "VGK Golden Knights": 1.8475
+        },
+        "efbet": {
+          "Anaheim Ducks": 1.9804,
+          "Vegas Golden Knights": 1.9009
+        },
+        "elabet": {
+          "ANA Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8696
+        },
+        "fanatics": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8696
+        },
+        "fanduel": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.8333
+        },
+        "fliff": {
+          "ANA Ducks": 1.9524,
+          "VGK Golden Knights": 1.8333
+        },
+        "fortuna_cz": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8621
+        },
+        "fortuna_pl": {
+          "Anaheim Ducks": 1.9174,
+          "Vegas Golden Knights": 1.8333
+        },
+        "hardrock": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8696
+        },
+        "heritage": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.8929
+        },
+        "jazzsports": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.8333
+        },
+        "jouezsport": {
+          "Anaheim Ducks": 1.9091,
+          "Vegas Golden Knights": 1.7692
+        },
+        "kalshi": {
+          "Anaheim": 2.04,
+          "Vegas": 1.9259
+        },
+        "lowvig": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.8772
+        },
+        "lvbet": {
+          "Anaheim Ducks": 1.9174,
+          "Vegas Golden Knights": 1.8475
+        },
+        "marcaapuestas": {
+          "ANA Ducks": 2.0,
+          "VGK Golden Knights": 1.8333
+        },
+        "matchbook": {
+          "Anaheim Ducks": 2.06,
+          "Vegas Golden Knights": 1.9174
+        },
+        "netbet_ro": {
+          "Anaheim Ducks": 1.9009,
+          "Vegas Golden Knights": 1.8197
+        },
+        "novibet": {
+          "ANA Ducks": 1.9709,
+          "Vegas Golden Knights": 1.8403
+        },
+        "novig": {
+          "Anaheim Ducks": 2.06,
+          "Vegas Golden Knights": 1.9259
+        },
+        "olybet": {
+          "Anaheim Ducks": 1.8,
+          "Vegas Golden Knights": 1.7407
+        },
+        "opap_retail": {
+          "Anaheim Ducks": 1.8772,
+          "Vegas Golden Knights": 1.8
+        },
+        "paddypower": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.8333
+        },
+        "palmerbet": {
+          "Anaheim Ducks": 1.9901,
+          "Vegas Golden Knights": 1.8197
+        },
+        "pamestoixima": {
+          "Anaheim Ducks": 1.9174,
+          "Vegas Golden Knights": 1.8403
+        },
+        "pinnacle": {
+          "Anaheim Ducks": 1.9804,
+          "Vegas Golden Knights": 1.9259
+        },
+        "placard": {
+          "Anaheim Ducks": 1.8696,
+          "Vegas Golden Knights": 1.7299
+        },
+        "playup": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8475
+        },
+        "pmu": {
+          "Anaheim Ducks": 1.8696,
+          "Vegas Golden Knights": 1.7092
+        },
+        "polymarket": {
+          "Anaheim Ducks": 2.04,
+          "Vegas Golden Knights": 1.9259
+        },
+        "polymarket_us": {
+          "Ducks": 2.04,
+          "Golden Knights": 1.9259
+        },
+        "prophetx": {
+          "Anaheim Ducks": 2.07,
+          "Vegas Golden Knights": 1.9174
+        },
+        "rebet": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8621
+        },
+        "sazka": {
+          "Anaheim Ducks": 1.9259,
+          "Vegas Golden Knights": 1.8333
+        },
+        "skybet": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.7246
+        },
+        "smarkets": {
+          "Ducks": 2.02,
+          "Golden Knights": 1.9009
+        },
+        "sportium": {
+          "ANA Ducks": 1.9091,
+          "VGK Golden Knights": 1.8333
+        },
+        "sportna": {
+          "Anaheim": 1.8696,
+          "Vegas Golden Knights": 1.7874
+        },
+        "sportybet_ng": {
+          "Anaheim Ducks": 1.9709,
+          "Vegas Golden Knights": 1.8696
+        },
+        "sportzino": {
+          "ANA Ducks": 1.8696,
+          "Vegas Golden Knights": 1.8696
+        },
+        "starsports": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8333
+        },
+        "stoiximan": {
+          "Anaheim Ducks": 1.9804,
+          "Vegas Golden Knights": 1.7812
+        },
+        "sts": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8475
+        },
+        "supabets": {
+          "Anaheim Ducks": 1.9091,
+          "Vegas Golden Knights": 1.8333
+        },
+        "superbet_pl": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8333
+        },
+        "superbet_ro": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8333
+        },
+        "supersport": {
+          "Anaheim Ducks": 1.9009,
+          "Vegas Golden Knights": 1.8475
+        },
+        "sxbet": {
+          "Anaheim Ducks": 2.06,
+          "Vegas Golden Knights": 1.9259
+        },
+        "synot": {
+          "Anaheim Ducks": 1.9259,
+          "Vegas Golden Knights": 1.8403
+        },
+        "tab_au": {
+          "Anaheim": 1.9524,
+          "Vegas": 1.8475
+        },
+        "teapuesto": {
+          "Anaheim Ducks": 1.8772,
+          "Vegas Golden Knights": 1.7874
+        },
+        "thescorebet": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8696
+        },
+        "thrillzz": {
+          "Anaheim Ducks": 1.9259,
+          "Vegas Golden Knights": 1.7519
+        },
+        "tipico": {
+          "Anaheim Ducks": 1.9259,
+          "Vegas Golden Knights": 1.7519
+        },
+        "tipp3": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8475
+        },
+        "tippmix": {
+          "Anaheim Ducks": 1.8403,
+          "Vegas Golden Knights": 1.7576
+        },
+        "tonybet": {
+          "Anaheim Ducks": 1.9615,
+          "Vegas Golden Knights": 1.8475
+        },
+        "totalbet": {
+          "Anaheim Ducks": 1.8772,
+          "Vegas Golden Knights": 1.7874
+        },
+        "toto": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8696
+        },
+        "underdog_predict": {
+          "Anaheim Ducks": 1.9615,
+          "Vegas Golden Knights": 1.8547
+        },
+        "unibet": {
+          "Anaheim Ducks": 2.02,
+          "Vegas Golden Knights": 1.8333
+        },
+        "veikkaus": {
+          "Anaheim Ducks": 2.0,
+          "Vegas Golden Knights": 1.813
+        },
+        "winmasters": {
+          "Anaheim Ducks": 1.9615,
+          "Vegas Golden Knights": 1.8403
+        },
+        "youwager": {
+          "Anaheim Ducks": 1.9524,
+          "Vegas Golden Knights": 1.8696
+        }
+      }
+    },
+    {
+      "fixture_id": "1035248",
+      "sport": "NHL",
+      "match": "Seattle Kraken vs San Jose Sharks (NHL)",
+      "start_time": "2026-12-23T02:40:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.7519
+        },
+        "ballybet": {
+          "Seattle Kraken": 2.05,
+          "San Jos\u00e9 Sharks": 1.8
+        },
+        "bet105": {
+          "Seattle Kraken": 2.12,
+          "San Jose Sharks": 1.8065
+        },
+        "bet99": {
+          "SEA Kraken": 2.05,
+          "SJ Sharks": 1.8
+        },
+        "bet9ja": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.7576
+        },
+        "betclic_pt": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.7299
+        },
+        "betdex": {
+          "Seattle Kraken": 2.12,
+          "San Jose Sharks": 1.813
+        },
+        "betfair_ex": {
+          "Seattle Kraken": 2.14,
+          "San Jose Sharks": 1.8403
+        },
+        "betika": {
+          "Seattle Kraken": 2.08,
+          "San Jose": 1.7874
+        },
+        "betmgm": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.8
+        },
+        "betonlineag": {
+          "Seattle Kraken": 2.1,
+          "San Jose Sharks": 1.8
+        },
+        "betparx": {
+          "Seattle Kraken": 2.05,
+          "San Jos\u00e9 Sharks": 1.8
+        },
+        "betrivers": {
+          "Seattle Kraken": 2.05,
+          "San Jos\u00e9 Sharks": 1.8
+        },
+        "betus": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.8
+        },
+        "betway_za": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.7299
+        },
+        "bovada": {
+          "Seattle Kraken": 2.07,
+          "San Jose Sharks": 1.7812
+        },
+        "coderemx": {
+          "SEA Kraken": 2.05,
+          "SJ Sharks": 1.7519
+        },
+        "courtside": {
+          "Seattle Kraken": 2.04,
+          "San Jose Sharks": 1.8333
+        },
+        "dafabet": {
+          "Seattle Kraken": 2.08,
+          "San Jose Sharks": 1.7874
+        },
+        "danskespil": {
+          "Seattle Kraken": 2.01,
+          "San Jose Sharks": 1.7812
+        },
+        "draftkings": {
+          "SEA Kraken": 2.02,
+          "SJ Sharks": 1.8197
+        },
+        "efbet": {
+          "Seattle Kraken": 2.07,
+          "San Jose Sharks": 1.8
+        },
+        "elabet": {
+          "SEA Kraken": 2.05,
+          "SJ Sharks": 1.8
+        },
+        "fanatics": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.8
+        },
+        "fanduel": {
+          "Seattle Kraken": 2.02,
+          "San Jose Sharks": 1.8197
+        },
+        "fliff": {
+          "SEA Kraken": 2.0,
+          "SJ Sharks": 1.8
+        },
+        "fortuna_cz": {
+          "Seattle Kraken": 2.06,
+          "San Jose Sharks": 1.7692
+        },
+        "fortuna_pl": {
+          "Seattle Kraken": 2.02,
+          "San Jose Sharks": 1.7519
+        },
+        "hardrock": {
+          "Seattle Kraken": 2.1,
+          "San Jose Sharks": 1.7692
+        },
+        "heritage": {
+          "Seattle Kraken": 2.07,
+          "San Jose Sharks": 1.8403
+        },
+        "jazzsports": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.8333
+        },
+        "jouezsport": {
+          "Seattle Kraken": 1.9524,
+          "San Jose Sharks": 1.7299
+        },
+        "kalshi": {
+          "Seattle Kraken": 2.13,
+          "San Jose": 1.8547
+        },
+        "lowvig": {
+          "Seattle Kraken": 2.1,
+          "San Jose Sharks": 1.8
+        },
+        "lvbet": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.7519
+        },
+        "marcaapuestas": {
+          "SEA Kraken": 2.05,
+          "SJ Sharks": 1.8
+        },
+        "matchbook": {
+          "Seattle Kraken": 2.14,
+          "San Jose Sharks": 1.8475
+        },
+        "netbet_ro": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.7194
+        },
+        "novibet": {
+          "SEA Kraken": 2.05,
+          "SJ Sharks": 1.7812
+        },
+        "novig": {
+          "Seattle Kraken": 2.13,
+          "San Jose Sharks": 1.8547
+        },
+        "olybet": {
+          "Seattle Kraken": 1.8772,
+          "San Jose Sharks": 1.6711
+        },
+        "opap_retail": {
+          "Seattle Kraken": 1.9804,
+          "San Jose Sharks": 1.7092
+        },
+        "paddypower": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.8333
+        },
+        "palmerbet": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.813
+        },
+        "pamestoixima": {
+          "Seattle Kraken": 2.02,
+          "San Jose Sharks": 1.7519
+        },
+        "pinnacle": {
+          "Seattle Kraken": 2.12,
+          "San Jose Sharks": 1.8065
+        },
+        "placard": {
+          "Seattle Kraken": 1.9091,
+          "San Jose Sharks": 1.6993
+        },
+        "playup": {
+          "Seattle Kraken": 2.02,
+          "San Jose Sharks": 1.8
+        },
+        "pmu": {
+          "Seattle Kraken": 1.9009,
+          "San Jos\u00e9 Sharks": 1.6711
+        },
+        "polymarket": {
+          "Seattle Kraken": 2.13,
+          "San Jose Sharks": 1.8547
+        },
+        "polymarket_us": {
+          "Kraken": 2.13,
+          "Sharks": 1.8547
+        },
+        "prophetx": {
+          "Seattle Kraken": 2.14,
+          "San Jose Sharks": 2.8403
+        },
+        "rebet": {
+          "Seattle Kraken": 2.06,
+          "San Jose Sharks": 1.7692
+        },
+        "sazka": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.7692
+        },
+        "skybet": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.7246
+        },
+        "smarkets": {
+          "Kraken": 2.1,
+          "Sharks": 1.8403
+        },
+        "sportna": {
+          "Seattle": 1.8772,
+          "San Jose": 1.7874
+        },
+        "sportybet_ng": {
+          "Seattle Kraken": 2.1,
+          "San Jose Sharks": 1.7812
+        },
+        "sportzino": {
+          "SEA Kraken": 2.0,
+          "SJ Sharks": 1.7407
+        },
+        "starsports": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.8
+        },
+        "stoiximan": {
+          "Seattle Kraken": 1.9804,
+          "San Jose Sharks": 1.7812
+        },
+        "sts": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.7519
+        },
+        "supabets": {
+          "Seattle Kraken": 2.02,
+          "San Jose Sharks": 1.7407
+        },
+        "superbet_pl": {
+          "Seattle Kraken": 2.02,
+          "San Jose Sharks": 1.7812
+        },
+        "superbet_ro": {
+          "Seattle Kraken": 2.02,
+          "San Jose Sharks": 1.7812
+        },
+        "supersport": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.7519
+        },
+        "sxbet": {
+          "Seattle Kraken": 2.14,
+          "San Jose Sharks": 1.8403
+        },
+        "synot": {
+          "Seattle Kraken": 2.04,
+          "San Jose Sharks": 1.7576
+        },
+        "tab_au": {
+          "Seattle": 2.0,
+          "San Jose": 1.8
+        },
+        "teapuesto": {
+          "Seattle Kraken": 1.9804,
+          "San Jose Sharks": 1.7092
+        },
+        "thescorebet": {
+          "Seattle Kraken": 2.1,
+          "San Jose Sharks": 1.7692
+        },
+        "thrillzz": {
+          "Seattle Kraken": 1.9091,
+          "San Jose Sharks": 1.7407
+        },
+        "tipico": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.6993
+        },
+        "tipp3": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.7519
+        },
+        "tippmix": {
+          "Seattle Kraken": 1.9434,
+          "San Jose Sharks": 1.6803
+        },
+        "tonybet": {
+          "Seattle Kraken": 2.07,
+          "San Jose Sharks": 1.7576
+        },
+        "totalbet": {
+          "Seattle Kraken": 1.9804,
+          "San Jose Sharks": 1.7092
+        },
+        "toto": {
+          "Seattle Kraken": 2.1,
+          "San Jose Sharks": 1.7692
+        },
+        "underdog_predict": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.7874
+        },
+        "unibet": {
+          "Seattle Kraken": 2.05,
+          "San Jos\u00e9 Sharks": 1.8
+        },
+        "veikkaus": {
+          "Seattle Kraken": 2.0,
+          "San Jose Sharks": 1.813
+        },
+        "winmasters": {
+          "Seattle Kraken": 2.0,
+          "San-Jose Sharks": 1.7812
+        },
+        "youwager": {
+          "Seattle Kraken": 2.05,
+          "San Jose Sharks": 1.8
+        }
+      }
+    },
+    {
+      "fixture_id": "1101334",
+      "sport": "Cricket",
+      "match": "New Zealand (W) vs Bangladesh (W) (Cricket)",
+      "start_time": "2026-12-22T22:00:00Z",
+      "books": {
+        "bovada": {
+          "New Zealand (W)": 1.05,
+          "Bangladesh (W)": 10.0
+        },
+        "draftkings": {
+          "New Zealand [W]": 1.04,
+          "Bangladesh [W]": 9.5
+        },
+        "pinnacle": {
+          "New Zealand W": 1.0455,
+          "Bangladesh W": 9.76
+        }
+      }
+    },
+    {
+      "fixture_id": "1086236",
+      "sport": "Cricket",
+      "match": "Adelaide Strikers vs Sydney Thunder (Cricket)",
+      "start_time": "2026-12-23T08:15:00Z",
+      "books": {
+        "bovada": {
+          "Adelaide Strikers": 1.7692,
+          "Sydney Thunder": 2.1
+        },
+        "draftkings": {
+          "Adelaide Strikers": 1.7143,
+          "Sydney Thunder": 2.1
+        },
+        "kalshi": {
+          "Adelaide Strikers": 1.8197,
+          "Sydney Thunder": 2.22
+        },
+        "pinnacle": {
+          "Adelaide Strikers": 1.6993,
+          "Sydney Thunder": 2.21
+        }
+      }
+    },
+    {
+      "fixture_id": "1031831",
+      "sport": "EuroLeague",
+      "match": "Besiktas vs Fenerbahce (EuroLeague)",
+      "start_time": "2026-12-22T17:00:00Z",
+      "books": {
+        "ballybet": {
+          "Besiktas": 3.0,
+          "Fenerbahce SK": 1.3774
+        },
+        "betfair_ex": {
+          "Besiktas JK": 3.2,
+          "Fenerbahce Istanbul": 1.4405
+        },
+        "betparx": {
+          "Besiktas": 3.0,
+          "Fenerbahce SK": 1.3774
+        },
+        "betrivers": {
+          "Besiktas": 3.0,
+          "Fenerbahce SK": 1.3774
+        },
+        "bovada": {
+          "Besiktas": 3.0,
+          "Fenerbahce": 1.4
+        },
+        "danskespil": {
+          "Besiktas": 3.0,
+          "Fenerbahce Istanbul": 1.3802
+        },
+        "draftkings": {
+          "Besiktas": 3.0,
+          "Fenerbahce": 1.4082
+        },
+        "elabet": {
+          "Besiktas": 3.35,
+          "Fenerbahce": 1.4202
+        },
+        "interwetten": {
+          "Besiktas JK": 3.0,
+          "Fenerbahce Istanbul": 1.3704
+        },
+        "jouezsport": {
+          "Besiktas JK": 2.8,
+          "Fenerbahce Istanbul": 1.3597
+        },
+        "kalshi": {
+          "Besiktas JK": 3.23,
+          "Fenerbahce Istanbul": 1.4292
+        },
+        "pinnacle": {
+          "Besiktas JK": 3.02,
+          "Fenerbahce": 1.4149
+        },
+        "pred": {
+          "Besiktas": 3.25,
+          "Fenerbahce": 1.4329
+        },
+        "sbobet": {
+          "Besiktas JK": 2.92,
+          "Fenerbahce": 1.3802
+        },
+        "stoiximan": {
+          "Besiktas": 3.15,
+          "Fenerbahce": 1.3704
+        },
+        "superbet_ro": {
+          "Besiktas": 2.95,
+          "Fenerbahce": 1.3802
+        },
+        "unibet": {
+          "Besiktas": 3.0,
+          "Fenerbahce SK": 1.3774
+        },
+        "veikkaus": {
+          "Besiktas JK": 2.98,
+          "Fenerbahce Istanbul": 1.3704
+        },
+        "winmasters": {
+          "Besiktas": 3.0,
+          "Fenerbahce": 1.4098
+        }
+      }
+    },
+    {
+      "fixture_id": "1031908",
+      "sport": "EuroLeague",
+      "match": "Hapoel Tel Aviv vs Partizan (EuroLeague)",
+      "start_time": "2026-12-22T18:45:00Z",
+      "books": {
+        "ballybet": {
+          "Hapoel Tel Aviv": 1.4255,
+          "Partizan Belgrade": 2.8
+        },
+        "betfair_ex": {
+          "Hapoel Tel-Aviv": 1.4405,
+          "KK Partizan Belgrade": 3.15
+        },
+        "betparx": {
+          "Hapoel Tel Aviv": 1.4255,
+          "Partizan Belgrade": 2.8
+        },
+        "betrivers": {
+          "Hapoel Tel Aviv": 1.4255,
+          "Partizan Belgrade": 2.8
+        },
+        "bovada": {
+          "Hapoel Tel Aviv": 1.4,
+          "Partizan": 3.0
+        },
+        "dafabet": {
+          "Hapoel Tel-Aviv": 1.4292,
+          "Partizan": 2.85
+        },
+        "danskespil": {
+          "Hapoel Tel Aviv": 1.4,
+          "KK Partizan Nis Belgrade": 2.8
+        },
+        "draftkings": {
+          "Hapoel Tel Aviv": 1.4348,
+          "KK Partizan": 2.9
+        },
+        "elabet": {
+          "Hapoel Tel-Aviv": 1.4167,
+          "Partizan": 2.95
+        },
+        "interwetten": {
+          "Hapoel Tel-Aviv": 1.4292,
+          "KK Partizan Belgrade": 2.8
+        },
+        "jouezsport": {
+          "Hapoel Tel Aviv": 1.3802,
+          "KK Partizan Nis Belgrade": 2.75
+        },
+        "kalshi": {
+          "Hapoel Tel-Aviv": 1.4484,
+          "KK Partizan Belgrade": 3.12
+        },
+        "pinnacle": {
+          "Hapoel Tel-Aviv": 1.4115,
+          "KK Partizan Belgrade": 3.03
+        },
+        "pred": {
+          "Hapoel Tel Aviv": 1.4525,
+          "Partizan": 3.14
+        },
+        "sbobet": {
+          "Hapoel Tel Aviv": 1.4098,
+          "KK Partizan": 2.81
+        },
+        "stoiximan": {
+          "Hapoel Tel Aviv": 1.4405,
+          "Partizan": 2.82
+        },
+        "superbet_ro": {
+          "Hapoel Tel Aviv": 1.4202,
+          "Partizan": 2.8
+        },
+        "unibet": {
+          "Hapoel Tel Aviv": 1.4255,
+          "Partizan Belgrade": 2.8
+        },
+        "veikkaus": {
+          "Hapoel Tel Aviv": 1.4098,
+          "KK Partizan Nis Belgrade": 2.82
+        },
+        "winmasters": {
+          "Hapoel Tel Aviv": 1.4292,
+          "Partizan": 2.88
+        }
+      }
+    },
+    {
+      "fixture_id": "1031833",
+      "sport": "EuroLeague",
+      "match": "Bayern Munich vs Olympiakos (EuroLeague)",
+      "start_time": "2026-12-22T19:00:00Z",
+      "books": {
+        "ballybet": {
+          "FC Bayern M\u00fcnchen": 3.2,
+          "Olympiacos BC": 1.3497
+        },
+        "betfair_ex": {
+          "Bayern Munich": 3.5,
+          "BC Olympiakos Piraeus": 1.3802
+        },
+        "betparx": {
+          "FC Bayern M\u00fcnchen": 3.2,
+          "Olympiacos BC": 1.3497
+        },
+        "betrivers": {
+          "FC Bayern M\u00fcnchen": 3.2,
+          "Olympiacos BC": 1.3497
+        },
+        "bovada": {
+          "Bayern Munich": 3.2,
+          "Olympiacos": 1.3636
+        },
+        "dafabet": {
+          "Bayern Munich": 3.2,
+          "Olympiakos": 1.3597
+        },
+        "danskespil": {
+          "Bayern M\u00fcnchen": 3.15,
+          "Olympiacos Piraeus": 1.3597
+        },
+        "draftkings": {
+          "FC Bayern Munich": 3.2,
+          "Olympiacos": 1.3704
+        },
+        "elabet": {
+          "Bayern Munich": 3.4,
+          "Olympiakos": 1.3333
+        },
+        "interwetten": {
+          "Bayern Munich": 3.15,
+          "BC Olympiakos Piraeus": 1.3497
+        },
+        "jouezsport": {
+          "FC Bayern Munich": 3.0,
+          "Olympiacos Piraeus": 1.33
+        },
+        "kalshi": {
+          "Bayern Munich": 3.45,
+          "BC Olympiakos Piraeus": 1.3891
+        },
+        "pinnacle": {
+          "Bayern Munich": 3.2,
+          "Olympiakos BC": 1.3759
+        },
+        "pred": {
+          "FC Bayern Munchen": 3.36,
+          "Olympiacos": 1.3922
+        },
+        "sbobet": {
+          "Bayern Munchen": 3.04,
+          "Olympiacos BC": 1.3497
+        },
+        "superbet_ro": {
+          "Bayern Munchen": 3.2,
+          "Olympiacos": 1.33
+        },
+        "unibet": {
+          "FC Bayern M\u00fcnchen": 3.2,
+          "Olympiacos BC": 1.3497
+        },
+        "veikkaus": {
+          "FC Bayern Munich": 3.15,
+          "Olympiacos Piraeus": 1.3497
+        },
+        "winmasters": {
+          "Bayern Munich": 3.15,
+          "Olympiacos": 1.3704
+        }
+      }
+    },
+    {
+      "fixture_id": "1031837",
+      "sport": "EuroLeague",
+      "match": "ASVEL Lyon-Villeurbanne vs Barcelona (EuroLeague)",
+      "start_time": "2026-12-22T19:00:00Z",
+      "books": {
+        "ballybet": {
+          "ASVEL Lyon-Villeurbanne": 2.48,
+          "FC Barcelona": 1.5376
+        },
+        "betfair_ex": {
+          "ASVEL Lyon-Villeurbanne": 2.56,
+          "FC Barcelona": 1.5988
+        },
+        "betparx": {
+          "ASVEL Lyon-Villeurbanne": 2.48,
+          "FC Barcelona": 1.5376
+        },
+        "betrivers": {
+          "ASVEL Lyon-Villeurbanne": 2.48,
+          "FC Barcelona": 1.5376
+        },
+        "bovada": {
+          "ASVEL Basket": 2.45,
+          "Barcelona": 1.5714
+        },
+        "dafabet": {
+          "Asvel Basket": 2.44,
+          "Barcelona": 1.5587
+        },
+        "danskespil": {
+          "ASVEL Lyon Villeurbanne": 2.4,
+          "FC Barcelona": 1.5405
+        },
+        "draftkings": {
+          "Lyon-Villeurbanne": 2.42,
+          "FC Barcelona": 1.5882
+        },
+        "elabet": {
+          "ASVEL Lyon-Villeurbanne": 2.65,
+          "Barcelona": 1.5
+        },
+        "interwetten": {
+          "ASVEL Lyon-Villeurbanne": 2.45,
+          "FC Barcelona": 1.5495
+        },
+        "jouezsport": {
+          "ASVEL Lyon Villeurbanne": 2.3,
+          "FC Barcelona": 1.5291
+        },
+        "kalshi": {
+          "ASVEL Lyon-Villeurbanne": 2.56,
+          "FC Barcelona": 1.641
+        },
+        "pinnacle": {
+          "Asvel Villeurbanne": 2.46,
+          "Barcelona": 1.5814
+        },
+        "pred": {
+          "ASVEL Lyon-Villeurbanne": 2.51,
+          "Barcelona": 1.5917
+        },
+        "sbobet": {
+          "ASVEL Lyon Villeurbanne": 2.38,
+          "Barcelona": 1.5814
+        },
+        "stoiximan": {
+          "ASVEL Lyon-Villeurbanne": 2.47,
+          "Barcelona": 1.5495
+        },
+        "superbet_ro": {
+          "ASVEL": 2.4,
+          "Barcelona": 1.5587
+        },
+        "unibet": {
+          "ASVEL Lyon-Villeurbanne": 2.48,
+          "FC Barcelona": 1.5376
+        },
+        "veikkaus": {
+          "ASVEL Lyon Villeurbanne": 2.4,
+          "FC Barcelona": 1.5495
+        },
+        "winmasters": {
+          "ASVEL Lyon-Villeurbanne": 2.46,
+          "Barcelona": 1.5714
+        }
+      }
+    },
+    {
+      "fixture_id": "1031838",
+      "sport": "EuroLeague",
+      "match": "Virtus Bologna vs Real Madrid (EuroLeague)",
+      "start_time": "2026-12-22T19:30:00Z",
+      "books": {
+        "ballybet": {
+          "Virtus Bologna": 2.6,
+          "Real Madrid Baloncesto": 1.5
+        },
+        "betfair_ex": {
+          "Virtus Bologna": 2.84,
+          "Real Madrid": 1.5291
+        },
+        "betparx": {
+          "Virtus Bologna": 2.6,
+          "Real Madrid Baloncesto": 1.5
+        },
+        "betrivers": {
+          "Virtus Bologna": 2.6,
+          "Real Madrid Baloncesto": 1.5
+        },
+        "bovada": {
+          "Virtus Bologna": 2.75,
+          "Real Madrid BC": 1.4651
+        },
+        "dafabet": {
+          "Virtus Bologna": 2.7,
+          "Real Madrid": 1.4695
+        },
+        "danskespil": {
+          "Virtus Bologna": 2.7,
+          "Real Madrid": 1.4695
+        },
+        "draftkings": {
+          "Virtus Bologna": 2.8,
+          "Real Madrid": 1.4587
+        },
+        "elabet": {
+          "Virtus": 2.75,
+          "Real Madrid": 1.4762
+        },
+        "interwetten": {
+          "Virtus Bologna": 2.7,
+          "Real Madrid": 1.4505
+        },
+        "jouezsport": {
+          "Virtus Bologna": 2.5,
+          "Real Madrid": 1.4405
+        },
+        "kalshi": {
+          "Virtus Bologna": 2.86,
+          "Real Madrid": 1.5376
+        },
+        "pinnacle": {
+          "Virtus Bologna": 2.76,
+          "Real Madrid": 1.4785
+        },
+        "pred": {
+          "Virtus Bologna": 2.87,
+          "Real Madrid": 1.5208
+        },
+        "sbobet": {
+          "Virtus Bologna": 2.69,
+          "Real Madrid BC": 1.4505
+        },
+        "stoiximan": {
+          "Virtus Bologna": 2.67,
+          "Real Madrid": 1.4695
+        },
+        "superbet_ro": {
+          "Virtus Bologna": 2.62,
+          "Real Madrid": 1.4695
+        },
+        "unibet": {
+          "Virtus Bologna": 2.6,
+          "Real Madrid Baloncesto": 1.5
+        },
+        "veikkaus": {
+          "Virtus Bologna": 2.65,
+          "Real Madrid": 1.4608
+        },
+        "winmasters": {
+          "Virtus Bologna": 2.7,
+          "Real Madrid": 1.4808
+        }
+      }
+    },
+    {
+      "fixture_id": "1031862",
+      "sport": "EuroLeague",
+      "match": "Dubai BC vs Panathinaikos (EuroLeague)",
+      "start_time": "2026-12-23T16:00:00Z",
+      "books": {
+        "ballybet": {
+          "BC Dubai": 1.8547,
+          "Panathinaikos": 1.9434
+        },
+        "betfair_ex": {
+          "Dubai Basketball": 1.8929,
+          "Panathinaikos BC": 1.9709
+        },
+        "betparx": {
+          "BC Dubai": 1.8547,
+          "Panathinaikos": 1.9434
+        },
+        "betrivers": {
+          "BC Dubai": 1.8547,
+          "Panathinaikos": 1.9434
+        },
+        "dafabet": {
+          "BC Dubai": 1.8621,
+          "Panathinaikos": 1.9091
+        },
+        "danskespil": {
+          "Dubai Basketball": 1.8333,
+          "Panathinaikos BC": 1.8696
+        },
+        "draftkings": {
+          "BC Dubai": 1.9259,
+          "Panathinaikos": 1.8929
+        },
+        "elabet": {
+          "Dubai Basketball": 1.9091,
+          "Panathinaikos": 1.9091
+        },
+        "interwetten": {
+          "Dubai Basketball": 1.9009,
+          "Panathinaikos BC": 1.9009
+        },
+        "jouezsport": {
+          "Dubai Basketball": 1.7692,
+          "Panathinaikos BC": 1.8
+        },
+        "kalshi": {
+          "Dubai Basketball": 1.9615,
+          "Panathinaikos BC": 1.9615
+        },
+        "pinnacle": {
+          "BC Dubai": 1.9434,
+          "Panathinaikos BC": 1.9091
+        },
+        "pred": {
+          "BC Dubai": 1.9346,
+          "Panathinaikos": 1.9346
+        },
+        "sbobet": {
+          "BC Dubai": 1.9174,
+          "Panathinaikos BC": 1.9009
+        },
+        "stoiximan": {
+          "Dubai BC": 1.8696,
+          "Panathinaikos": 1.9259
+        },
+        "superbet_ro": {
+          "Dubai": 1.8696,
+          "Panathinaikos": 1.9174
+        },
+        "unibet": {
+          "BC Dubai": 1.8547,
+          "Panathinaikos": 1.9434
+        },
+        "veikkaus": {
+          "Dubai Basketball": 1.8696,
+          "Panathinaikos BC": 1.9091
+        },
+        "winmasters": {
+          "Dubai": 1.8929,
+          "Panathinaikos": 1.9434
+        }
+      }
+    },
+    {
+      "fixture_id": "1031844",
+      "sport": "EuroLeague",
+      "match": "Zalgiris Kaunas vs Valencia (EuroLeague)",
+      "start_time": "2026-12-23T18:00:00Z",
+      "books": {
+        "ballybet": {
+          "\u017dalgiris Kaunas": 1.8197,
+          "Valencia Basket Club": 1.9709
+        },
+        "betparx": {
+          "\u017dalgiris Kaunas": 1.8197,
+          "Valencia Basket Club": 1.9709
+        },
+        "betrivers": {
+          "\u017dalgiris Kaunas": 1.8197,
+          "Valencia Basket Club": 1.9709
+        },
+        "dafabet": {
+          "Zalgiris": 1.8,
+          "Valencia": 1.9804
+        },
+        "danskespil": {
+          "BC Zalgiris Kaunas": 1.7692,
+          "Valencia Basket": 1.9259
+        },
+        "draftkings": {
+          "Zalgiris Kaunas": 1.8929,
+          "Valencia Basket Club": 1.9259
+        },
+        "elabet": {
+          "Zalgiris": 1.8696,
+          "Valencia": 1.9524
+        },
+        "interwetten": {
+          "BC Zalgiris Kaunas": 1.8,
+          "Valencia Basket": 2.0
+        },
+        "jouezsport": {
+          "BC Zalgiris Kaunas": 1.7299,
+          "Valencia Basket": 1.8696
+        },
+        "kalshi": {
+          "BC Zalgiris Kaunas": 1.9259,
+          "Valencia Basket": 2.0
+        },
+        "pinnacle": {
+          "BC Zalgiris Kaunas": 1.885,
+          "Valencia BC": 1.9709
+        },
+        "pred": {
+          "Zalgiris Kaunas": 1.8929,
+          "Valencia": 1.9709
+        },
+        "sbobet": {
+          "BC Zalgiris Kaunas": 1.8475,
+          "Valencia Basket": 1.9709
+        },
+        "stoiximan": {
+          "Zalgiris Kaunas": 1.8,
+          "Valencia": 2.02
+        },
+        "superbet_ro": {
+          "Zalgiris": 1.8696,
+          "Valencia": 1.9174
+        },
+        "unibet": {
+          "\u017dalgiris Kaunas": 1.8197,
+          "Valencia Basket Club": 1.9709
+        },
+        "veikkaus": {
+          "BC Zalgiris Kaunas": 1.8,
+          "Valencia Basket": 1.9709
+        },
+        "winmasters": {
+          "Zalgiris": 1.8475,
+          "Valencia": 1.9901
+        }
+      }
+    },
+    {
+      "fixture_id": "1031855",
+      "sport": "EuroLeague",
+      "match": "Crvena Zvezda vs Baskonia (EuroLeague)",
+      "start_time": "2026-12-23T19:00:00Z",
+      "books": {
+        "ballybet": {
+          "KK Crvena Zvezda Belgrade": 1.25,
+          "Saski Baskonia": 3.9
+        },
+        "betparx": {
+          "KK Crvena Zvezda Belgrade": 1.25,
+          "Saski Baskonia": 3.9
+        },
+        "betrivers": {
+          "KK Crvena Zvezda Belgrade": 1.25,
+          "Saski Baskonia": 3.9
+        },
+        "dafabet": {
+          "Crvena Zvezda": 1.2398,
+          "Baskonia": 3.9
+        },
+        "danskespil": {
+          "KK Crvena Zvezda": 1.2299,
+          "Baskonia Vitoria-Gasteiz": 3.75
+        },
+        "draftkings": {
+          "Crvena Zvezda": 1.2899,
+          "Baskonia": 3.75
+        },
+        "elabet": {
+          "Crvena Zvezda": 1.2857,
+          "Baskonia": 3.75
+        },
+        "interwetten": {
+          "KK Crvena zvezda Belgrade": 1.25,
+          "Baskonia Vitoria-Gasteiz": 3.9
+        },
+        "jouezsport": {
+          "KK Crvena Zvezda": 1.2299,
+          "Baskonia Vitoria-Gasteiz": 3.4
+        },
+        "kalshi": {
+          "KK Crvena zvezda Belgrade": 1.266,
+          "Baskonia Vitoria-Gasteiz": 4.0
+        },
+        "pinnacle": {
+          "Crvena Zvezda": 1.2778,
+          "Baskonia Vitoria Gasteiz": 3.91
+        },
+        "pred": {
+          "KK Crvena Zvezda": 1.2688,
+          "Saski Baskonia": 4.03
+        },
+        "stoiximan": {
+          "Crvena Zvezda": 1.2597,
+          "Baskonia": 3.9
+        },
+        "superbet_ro": {
+          "Crvena Zvezda": 1.25,
+          "Baskonia": 3.8
+        },
+        "unibet": {
+          "KK Crvena Zvezda Belgrade": 1.25,
+          "Saski Baskonia": 3.9
+        },
+        "veikkaus": {
+          "KK Crvena Zvezda": 1.2398,
+          "Baskonia Vitoria-Gasteiz": 3.9
+        },
+        "winmasters": {
+          "Crvena Zvezda": 1.2801,
+          "Baskonia": 3.8
+        }
+      }
+    },
+    {
+      "fixture_id": "1031860",
+      "sport": "EuroLeague",
+      "match": "Maccabi Tel Aviv vs Efes (EuroLeague)",
+      "start_time": "2026-12-23T19:05:00Z",
+      "books": {
+        "ballybet": {
+          "Maccabi Tel Aviv": 1.8264,
+          "Anadolu Efes": 1.9709
+        },
+        "betparx": {
+          "Maccabi Tel Aviv": 1.8264,
+          "Anadolu Efes": 1.9709
+        },
+        "betrivers": {
+          "Maccabi Tel Aviv": 1.8264,
+          "Anadolu Efes": 1.9709
+        },
+        "dafabet": {
+          "Maccabi Tel-Aviv": 1.7874,
+          "Anadolu Efes": 2.0
+        },
+        "danskespil": {
+          "Maccabi Tel Aviv": 1.7692,
+          "Anadolu Efes Istanbul": 1.9524
+        },
+        "draftkings": {
+          "Maccabi Tel Aviv": 1.8197,
+          "Anadolu Efes": 2.02
+        },
+        "elabet": {
+          "Maccabi Tel-Aviv": 1.8,
+          "Anadolu Efes": 2.05
+        },
+        "interwetten": {
+          "Maccabi Tel-Aviv": 1.8,
+          "Anadolu Efes SK": 2.0
+        },
+        "jouezsport": {
+          "Maccabi Tel Aviv": 1.6897,
+          "Anadolu Efes Istanbul": 1.9091
+        },
+        "kalshi": {
+          "Maccabi Tel-Aviv": 1.885,
+          "Anadolu Efes SK": 2.08
+        },
+        "pinnacle": {
+          "Maccabi Tel-Aviv": 1.8333,
+          "Anadolu Efes SK": 2.03
+        },
+        "pred": {
+          "Maccabi Tel Aviv": 1.8264,
+          "Anadolu Efes": 2.01
+        },
+        "sbobet": {
+          "Maccabi Tel Aviv": 1.8197,
+          "Anadolu Efes": 2.0
+        },
+        "stoiximan": {
+          "Maccabi Tel Aviv": 1.8197,
+          "Efes": 2.0
+        },
+        "superbet_ro": {
+          "Maccabi Tel Aviv": 1.7692,
+          "Anadolu Efes": 2.05
+        },
+        "unibet": {
+          "Maccabi Tel Aviv": 1.8264,
+          "Anadolu Efes": 1.9709
+        },
+        "veikkaus": {
+          "Maccabi Tel Aviv": 1.7812,
+          "Anadolu Efes Istanbul": 2.0
+        },
+        "winmasters": {
+          "Maccabi Tel Aviv": 1.813,
+          "Efes": 2.03
+        }
+      }
+    },
+    {
+      "fixture_id": "1031904",
+      "sport": "EuroLeague",
+      "match": "Olimpia Milano vs Paris Basketball (EuroLeague)",
+      "start_time": "2026-12-23T19:30:00Z",
+      "books": {
+        "ballybet": {
+          "Milano": 1.5556,
+          "Paris Basket": 2.43
+        },
+        "betparx": {
+          "Milano": 1.5556,
+          "Paris Basket": 2.43
+        },
+        "betrivers": {
+          "Milano": 1.5556,
+          "Paris Basket": 2.43
+        },
+        "dafabet": {
+          "Olimpia Milano": 1.6211,
+          "Paris Basketball": 2.27
+        },
+        "danskespil": {
+          "Olimpia Milano": 1.5917,
+          "Paris Basketball": 2.2
+        },
+        "draftkings": {
+          "Milano": 1.6173,
+          "Paris": 2.36
+        },
+        "elabet": {
+          "Olimpia Milano": 1.625,
+          "Paris Basketball": 2.35
+        },
+        "interwetten": {
+          "Olimpia Milano": 1.6289,
+          "Paris Basketball": 2.25
+        },
+        "jouezsport": {
+          "Olimpia Milano": 1.5405,
+          "Paris Basketball": 2.15
+        },
+        "kalshi": {
+          "Olimpia Milano": 1.6944,
+          "Paris Basketball": 2.38
+        },
+        "pinnacle": {
+          "Olimpia Milano": 1.6369,
+          "Paris": 2.34
+        },
+        "pred": {
+          "Olimpia Milano": 1.6173,
+          "Paris Basketball": 2.34
+        },
+        "sbobet": {
+          "Olimpia Milano": 1.6211,
+          "Paris Basketball": 2.25
+        },
+        "stoiximan": {
+          "Olimpia Milano": 1.6494,
+          "Paris Basketball": 2.27
+        },
+        "superbet_ro": {
+          "Milano": 1.6211,
+          "Paris": 2.27
+        },
+        "unibet": {
+          "Milano": 1.5556,
+          "Paris Basket": 2.43
+        },
+        "veikkaus": {
+          "Olimpia Milano": 1.6098,
+          "Paris Basketball": 2.27
+        }
+      }
+    },
+    {
+      "fixture_id": "32697",
+      "sport": "NFL",
+      "match": "Philadelphia Eagles vs Houston Texans (NFL)",
+      "start_time": "2026-12-25T01:15:00Z",
+      "books": {
+        "admiralbet_de": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2597
+        },
+        "ballybet": {
+          "Philadelphia Eagles": 3.65,
+          "Houston Texans": 1.2899
+        },
+        "bet105": {
+          "Philadelphia Eagles": 3.91,
+          "Houston Texans": 1.2817
+        },
+        "bet99": {
+          "PHI Eagles": 3.9,
+          "HOU Texans": 1.2778
+        },
+        "bet9ja": {
+          "Philadelphia Eagles": 3.8,
+          "Houston Texans": 1.2703
+        },
+        "betclic_pt": {
+          "PHI Eagles": 3.5,
+          "HOU Texans": 1.2398
+        },
+        "betdex": {
+          "Philadelphia Eagles": 3.95,
+          "Houston Texans": 1.2801
+        },
+        "betfair_ex": {
+          "Philadelphia Eagles": 4.0,
+          "Houston Texans": 1.3205
+        },
+        "betika": {
+          "Philadelphia": 3.65,
+          "Houston": 1.25
+        },
+        "betmgm": {
+          "Philadelphia Eagles": 3.8,
+          "Houston Texans": 1.2857
+        },
+        "betonlineag": {
+          "Philadelphia Eagles": 3.89,
+          "Houston Texans": 1.2778
+        },
+        "betparx": {
+          "Philadelphia Eagles": 3.65,
+          "Houston Texans": 1.2899
+        },
+        "betrivers": {
+          "Philadelphia Eagles": 3.65,
+          "Houston Texans": 1.2899
+        },
+        "betus": {
+          "Philadelphia Eagles": 4.0,
+          "Houston Texans": 1.2667
+        },
+        "betway": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2857
+        },
+        "bovada": {
+          "Philadelphia Eagles": 3.85,
+          "Houston Texans": 1.2778
+        },
+        "coderemx": {
+          "PHI Eagles": 3.9,
+          "HOU Texans": 1.2801
+        },
+        "courtside": {
+          "Philadelphia Eagles": 3.94,
+          "Houston Texans": 1.2874
+        },
+        "dafabet": {
+          "Philadelphia Eagles": 3.9,
+          "Houston Texans": 1.2801
+        },
+        "danskespil": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2899
+        },
+        "draftkings": {
+          "PHI Eagles": 3.86,
+          "HOU Texans": 1.2793
+        },
+        "efbet": {
+          "Philadelphia Eagles": 3.9,
+          "Houston Texans": 1.2703
+        },
+        "elabet": {
+          "PHI Eagles": 3.82,
+          "HOU Texans": 1.2667
+        },
+        "fanatics": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2857
+        },
+        "fanduel": {
+          "Philadelphia Eagles": 3.9,
+          "Houston Texans": 1.2778
+        },
+        "fliff": {
+          "PHI Eagles": 3.55,
+          "HOU Texans": 1.2817
+        },
+        "fortuna_cz": {
+          "Philadelphia": 3.75,
+          "Houston": 1.2597
+        },
+        "hardrock": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2667
+        },
+        "heritage": {
+          "Philadelphia Eagles": 3.83,
+          "Houston Texans": 1.2801
+        },
+        "hyperliquid": {
+          "Philadelphia Eagles": 4.07,
+          "Houston Texans": 1.3226
+        },
+        "jazzsports": {
+          "Philadelphia Eagles": 3.84,
+          "Houston Texans": 1.2778
+        },
+        "jouezsport": {
+          "Philadelphia Eagles": 3.25,
+          "Houston Texans": 1.2299
+        },
+        "kalshi": {
+          "Philadelphia Eagles": 4.0,
+          "Houston Texans": 1.3155
+        },
+        "livescorebet": {
+          "Philadelphia Eagles": 3.7,
+          "Houston Texans": 1.3003
+        },
+        "lowvig": {
+          "Philadelphia Eagles": 3.89,
+          "Houston Texans": 1.2778
+        },
+        "lvbet": {
+          "Philadelphia Eagles": 3.8,
+          "Houston Texans": 1.2801
+        },
+        "marathon": {
+          "Philadelphia Eagles": 3.65,
+          "Houston Texans": 1.2899
+        },
+        "marcaapuestas": {
+          "PHI Eagles": 3.9,
+          "HOU Texans": 1.2703
+        },
+        "matchbook": {
+          "Philadelphia Eagles": 4.0,
+          "Houston Texans": 1.3205
+        },
+        "meridianbet": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2597
+        },
+        "miseojeu": {
+          "Philadelphia Eagles": 3.95,
+          "Houston Texans": 1.2801
+        },
+        "netbet_ro": {
+          "Philadelphia Eagles": 3.57,
+          "Houston Texans": 1.25
+        },
+        "norsktipping": {
+          "Philadelphia Eagles": 3.45,
+          "Houston Texans": 1.2198
+        },
+        "novig": {
+          "Philadelphia Eagles": 4.0,
+          "Houston Texans": 1.3247
+        },
+        "olybet": {
+          "Philadelphia Eagles": 3.15,
+          "Houston Texans": 1.2101
+        },
+        "onexbet": {
+          "Philadelphia Eagles": 3.8,
+          "Houston Texans": 1.2778
+        },
+        "opap_retail": {
+          "Philadelphia Eagles": 3.9,
+          "Houston Texans": 1.2101
+        },
+        "paddypower": {
+          "Philadelphia Eagles": 3.5,
+          "Houston Texans": 1.2857
+        },
+        "palmerbet": {
+          "Philadelphia Eagles": 3.9,
+          "Houston Texans": 1.2597
+        },
+        "pamestoixima": {
+          "Philadelphia Eagles": 3.8,
+          "Houston Texans": 1.2703
+        },
+        "pinnacle": {
+          "Philadelphia Eagles": 3.91,
+          "Houston Texans": 1.2817
+        },
+        "placard": {
+          "Philadelphia Eagles": 3.4,
+          "Houston Texans": 1.2299
+        },
+        "playalberta": {
+          "PHI Eagles": 3.79,
+          "HOU Texans": 1.2899
+        },
+        "playup": {
+          "Philadelphia Eagles": 3.7,
+          "Houston Texans": 1.2801
+        },
+        "pmu": {
+          "Philadelphia Eagles": 3.45,
+          "Houston Texans": 1.2198
+        },
+        "polymarket": {
+          "Eagles": 3.85,
+          "Texans": 1.3333
+        },
+        "polymarket_us": {
+          "Philadelphia Eagles": 3.96,
+          "Houston Texans": 1.3333
+        },
+        "pred": {
+          "Philadelphia Eagles": 3.88,
+          "Houston Texans": 1.3367
+        },
+        "prophetx": {
+          "Philadelphia Eagles": 3.95,
+          "Houston Texans": 1.3175
+        },
+        "psk": {
+          "Philadelphia": 3.8,
+          "Houston": 1.25
+        },
+        "rebet": {
+          "Philadelphia Eagles": 3.9,
+          "Houston Texans": 1.2778
+        },
+        "skybet": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.25
+        },
+        "sportium": {
+          "PHI Eagles": 3.75,
+          "HOU Texans": 1.25
+        },
+        "sportybet_ng": {
+          "Philadelphia Eagles": 3.7,
+          "Houston Texans": 1.25
+        },
+        "sportzino": {
+          "PHI Eagles": 3.6,
+          "HOU Texans": 1.25
+        },
+        "starsports": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.25
+        },
+        "stoiximan": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2801
+        },
+        "strendus": {
+          "Philadelphia Eagles": 3.6,
+          "Houston Texans": 1.2198
+        },
+        "sts": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2703
+        },
+        "supabets": {
+          "Philadelphia Eagles": 3.74,
+          "Houston Texans": 1.2597
+        },
+        "superbet_pl": {
+          "Philadelphia Eagles": 3.5,
+          "Houston Texans": 1.3003
+        },
+        "superbet_ro": {
+          "Philadelphia Eagles": 3.55,
+          "Houston Texans": 1.3096
+        },
+        "supersport": {
+          "Philadelphia Eagles": 3.7,
+          "Houston Texans": 1.25
+        },
+        "sxbet": {
+          "Philadelphia Eagles": 4.04,
+          "Houston Texans": 1.3205
+        },
+        "synot": {
+          "Philadelphia Eagles": 3.81,
+          "Houston Texans": 1.2703
+        },
+        "tab_au": {
+          "Philadelphia Eagles": 3.7,
+          "Houston Texans": 1.2801
+        },
+        "teapuesto": {
+          "Philadelphia Eagles": 3.5,
+          "Houston Texans": 1.2398
+        },
+        "thescorebet": {
+          "Philadelphia Eagles": 3.9,
+          "Houston Texans": 1.2632
+        },
+        "thrillzz": {
+          "Philadelphia Eagles": 3.66,
+          "Houston Texans": 1.2198
+        },
+        "tipico": {
+          "Philadelphia Eagles": 3.8,
+          "Houston Texans": 1.25
+        },
+        "tipp3": {
+          "Philadelphia Eagles": 3.7,
+          "Houston Texans": 1.25
+        },
+        "tippmix": {
+          "Philadelphia Eagles": 3.4,
+          "Houston Texans": 1.2299
+        },
+        "tonybet": {
+          "Philadelphia Eagles": 3.65,
+          "Houston Texans": 1.25
+        },
+        "totalbet": {
+          "Philadelphia Eagles": 3.59,
+          "Houston Texans": 1.25
+        },
+        "toto": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2899
+        },
+        "underdog_predict": {
+          "Philadelphia Eagles": 3.8,
+          "Houston Texans": 1.3096
+        },
+        "veikkaus": {
+          "Philadelphia Eagles": 3.75,
+          "Houston Texans": 1.2703
+        },
+        "winamax": {
+          "Philadelphia Eagles": 3.1,
+          "Houston Texans": 1.2
+        },
+        "winmasters": {
+          "Philadelphia Eagles": 3.82,
+          "Houston Texans": 1.2597
+        },
+        "wplay": {
+          "Philadelphia Eagles": 3.9,
+          "Houston Texans": 1.2703
+        },
+        "youwager": {
+          "Philadelphia Eagles": 3.6,
+          "Houston Texans": 1.2941
+        }
+      }
+    },
+    {
+      "fixture_id": "1102805",
+      "sport": "Cricket",
+      "match": "Melbourne Renegades vs Hobart Hurricanes (Cricket)",
+      "start_time": "2026-12-24T08:15:00Z",
+      "books": {
+        "kalshi": {
+          "Melbourne Renegades": 1.9259,
+          "Hobart Hurricanes": 1.9259
+        },
+        "pinnacle": {
+          "Melbourne Renegades": 1.8696,
+          "Hobart Hurricanes": 1.9901
+        }
+      }
+    }
+  ]
+}

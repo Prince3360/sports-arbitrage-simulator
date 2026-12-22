@@ -1,0 +1,7 @@
+secrets.json
+.env
+arbsimulator_usage.json
+arbsimulator_sports_cache.json
+arbsimulator_odds_snapshots.json
+__pycache__/
+*.tmp
