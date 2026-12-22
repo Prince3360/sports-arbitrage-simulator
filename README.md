@@ -8,11 +8,14 @@ This simulator uses the Propline API. This is primarily because propline is an a
 To use this project (If you do not want to use a live api key and just want to test out the math. Make sure the snapshots_example file is in the folder, or you'll get an error.)
 1. Clone the repo:
    ```bash
-   git clone (https://github.com/Prince3360/sports-arbitrage-simulator)
+   git clone https://github.com/Prince3360/sports-arbitrage-simulator
+   ```
+   
+   ```bash
    cd sports-arbitrage-simulator
    ```
    
-2. Run the script:
+1. Run the script:
    ```bash
    python arbitrage-simulator-v2.py
    ```
